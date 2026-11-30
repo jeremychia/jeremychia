@@ -4,6 +4,10 @@ A repository of personal content used as raw material for resumes, cover letters
 
 **Start here:** read [narrative.md](narrative.md) first — it's the backbone every other file builds on. See also the top-level [`resume/README.md`](../README.md) for how these files fit into the wider skill workflow.
 
+## Private files
+
+Performance reviews, interview feedback, STAR stories, personality assessments and logistics are kept in `profile/` of the private `brag` repo, cloned next to this one. Do not copy them back here: this repo is public.
+
 ## Two versions
 
 | Folder | Purpose | Audience |
@@ -20,14 +24,14 @@ A repository of personal content used as raw material for resumes, cover letters
 | File | Purpose |
 |---|---|
 | [narrative.md](narrative.md) | Career arc — the "tell me about yourself" backbone |
-| [star-stories.md](star-stories.md) | Pre-written STAR stories organised by theme |
+| `star-stories.md` (private) | Pre-written STAR stories organised by theme |
 | [motivations.md](motivations.md) | What energises you, drains you, and what you're optimising for |
 | [values.md](values.md) | Non-negotiables and strong preferences |
-| [personality.md](personality.md) | Assessment results + commentary |
+| `personality.md` (private) | Assessment results + commentary |
 | [working-style.md](working-style.md) | How you work best — team size, management, feedback, ambiguity |
-| [logistics.md](logistics.md) | Notice period, location, salary, visa |
+| `logistics.md` (private) | Notice period, location, salary, visa |
 | [skills-to-learn.md](skills-to-learn.md) | Tools flagged as gaps across applications — prioritised by recurrence, written by `/adapt-resume` |
-| [interview-feedback.md](interview-feedback.md) | Synthesised patterns from post-rejection feedback across processes — what to fix, not just what happened |
+| `interview-feedback.md` (private) | Synthesised patterns from post-rejection feedback across processes — what to fix, not just what happened |
 
 ## Subfolders
 
@@ -35,8 +39,8 @@ A repository of personal content used as raw material for resumes, cover letters
 |---|---|
 | [verbose/](verbose/) | Full-prose version of the concise files above — write here first |
 | [academic/](academic/) | Material only relevant to teaching/academic applications, e.g. [teaching-statement.md](academic/teaching-statement.md) — kept out of the main folder since no skill reads it automatically |
-| [quarterly_reviews/](quarterly_reviews/) | Raw performance review PDFs, plus [summary.md](quarterly_reviews/summary.md) distilling recurring themes and quotable metrics across cycles |
-| [sources/](sources/) | Raw source files behind a derived `.md` elsewhere in this folder — assessment PDFs, feedback exports. Kept so a summary can be re-derived or re-checked later; nothing here is read directly by a skill |
+| `quarterly_reviews/` (private) | Raw performance review PDFs, plus `summary.md` (private) distilling recurring themes and quotable metrics across cycles |
+| `sources/` (private) | Raw source files behind a derived `.md` elsewhere in this folder — assessment PDFs, feedback exports. Kept so a summary can be re-derived or re-checked later; nothing here is read directly by a skill |
 
 Whenever a derived file (`personality.md`, `interview-feedback.md`, `quarterly_reviews/summary.md`) is distilled from a raw artifact, keep the raw artifact in `sources/` or its own subfolder rather than discarding it — the summary decays faster than the source stays useful.
 
