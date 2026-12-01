@@ -1,0 +1,79 @@
+name,website,hq_city,hq_country,berlin_presence,industry,size_hint,careers_url,bcorp_profile_url,confidence,notes
+Ecosia,ecosia.org,Berlin,Germany,hq,search engine / climate tech,200-300,https://www.ecosia.org/jobs,https://www.bcorporation.net/en-us/find-a-b-corp/company/ecosia-gmbh,high,"certified since 2014; data engineer roles use dbt/Airflow/Redshift; Berlin hybrid, some remote"
+Plan A,plana.earth,Berlin,Germany,hq,climate SaaS (carbon accounting),100-200,https://plana.earth/careers,https://www.bcorporation.net/en-us/find-a-b-corp/company/plan-a-earth,high,"certified 2022; has posted senior analytics engineer and senior data engineer (Snowflake/BigQuery); Berlin hybrid, remote-friendly"
+Clarity AI,clarity.ai,Madrid,Spain,office,sustainability data SaaS,300-500,boards.greenhouse.io/clarityai (greenhouse),https://www.bcorporation.net/en-us/find-a-b-corp/company/clarityai-germany-gmbh,high,"Berlin entity certified Sept 2024; data-heavy product; remote/hybrid roles"
+CEEZER,ceezer.earth,Berlin,Germany,hq,carbon credit SaaS,50-100,,https://www.bcorporation.net/en-us/find-a-b-corp/company/ceezer-software-gmb-h,high,certified May 2025
+Cleanhub,cleanhub.com,Berlin,Germany,hq,plastic-credit SaaS / marketplace,50-100,,https://www.bcorporation.net/en-us/find-a-b-corp/company/cleanhub-gmb-h,high,certified April 2025
+Climatiq,climatiq.io,Berlin,Germany,hq,emissions data API,20-50,,https://www.bcorporation.net/en-us/find-a-b-corp/company/climatiq-technologies-gmb-h,high,"remote-first (Berlin + Europe, within ~2h of CET); has hired data engineers"
+7NXT (Gymondo / 7Mind),7nxt.com,Berlin,Germany,hq,digital health / fitness apps,200-400,7nxt-gmbh.jobs.personio.de (personio),https://www.bcorporation.net/en-us/find-a-b-corp/company/7-nxt,high,"certified Dec 2025; senior data analyst roles; hybrid 3 days office"
+bcause,bcause.com,Berlin,Germany,hq,giving / fintech platform,<50,,https://www.bcorporation.net/en-us/find-a-b-corp/company/bcause-gmb-h,high,certified July 2025
+ecolytiq,ecolytiq.com,Berlin,Germany,hq,fintech climate data SaaS,50-100,,https://www.bcorporation.net/en-us/find-a-b-corp/company/ecolytiq-gmb-h,high,carbon footprint engine for banks
+Tomorrow Bank,tomorrow.one,Hamburg,Germany,none_known,fintech (neobank),100-200,https://www.tomorrow.one/en-DE/jobs,,medium,"B Corp since 2020 per company; Germany-based, remote within Germany likely"
+South Pole,southpole.com,Zurich,Switzerland,office,climate consulting / carbon data,1000+,,https://www.bcorporation.net/en-us/find-a-b-corp/company/south-pole-gmb-h,high,Berlin GmbH certified Sept 2022; consulting-heavy
+Too Good To Go,toogoodtogo.com,Copenhagen,Denmark,office,food-waste marketplace app,1000+,boards.greenhouse.io/toogoodtogo (greenhouse),https://www.bcorporation.net/en-us/find-a-b-corp/company/too-good-to-go-ap-s,high,"recertified 2024; has hired analytics engineers (Copenhagen/Paris); Berlin country office"
+Back Market,backmarket.com,Paris,France,office,refurbished electronics marketplace,1000+,https://jobs.backmarket.com (ashby),https://www.bcorporation.net/en-us/find-a-b-corp/company/back-market,high,"certified Mar 2023; has posted senior lead data engineer in Berlin; dbt/BigQuery stack"
+Vestiaire Collective,vestiairecollective.com,Paris,France,office,resale fashion marketplace,500-1000,jobs.lever.co/vestiairecollective (lever),https://www.bcorporation.net/en-us/find-a-b-corp/company/vestiaire-collective,high,"certified 2021; has posted analytics engineer in Berlin and senior analytics engineer (remote listing seen Oct 2026)"
+Brevo,brevo.com,Paris,France,office,CRM / marketing SaaS,500-1000,https://www.brevo.com/careers,,medium,"certified Mar 2025 per directory search; Berlin office from Newsletter2Go acquisition"
+Culture Amp,cultureamp.com,Melbourne,Australia,office,HR SaaS,500-1000,https://www.cultureamp.com/company/careers,https://www.bcorporation.net/en-us/find-a-b-corp/company/culture-amp,high,"recertified May 2026; EMEA hub in Berlin and London"
+Upsun (Platform.sh),upsun.com,Paris,France,none_known,cloud PaaS / developer platform,200-400,welcometothejungle.com/en/companies/upsun (wttj),https://www.bcorporation.net/en-us/find-a-b-corp/company/platformsh,high,"100% remote; actively hiring senior analytics engineer remote in France/Germany/Spain/UK (SQL, dbt, BigQuery)"
+Help Scout,helpscout.com,Boston,United States,none_known,customer support SaaS,150-200,https://www.helpscout.com/company/careers,,medium,"B Corp since 2019 per careers page; fully remote; contractors outside US/Canada"
+Kickstarter,kickstarter.com,New York,United States,none_known,crowdfunding platform,100-200,boards.greenhouse.io/kickstarter (greenhouse),https://www.bcorporation.net/en-us/find-a-b-corp/company/kickstarter-pbc,high,"certified 2014; mostly US remote"
+Coursera,coursera.org,Mountain View,United States,none_known,edtech,1000+,boards.greenhouse.io/coursera (greenhouse),https://www.bcorporation.net/en-us/find-a-b-corp/company/coursera,high,"remote-first; some roles open in Germany/UK"
+Lemonade,lemonade.com,New York,United States,none_known,insurtech,1000+,https://makers.lemonade.com,https://www.bcorporation.net/en-us/find-a-b-corp/company/lemonade-inc,high,"EU entity in Amsterdam; data-heavy; mostly NYC/Tel Aviv"
+Warby Parker,warbyparker.com,New York,United States,none_known,eyewear e-commerce / retail,1000+,https://careers.warbyparker.com,https://www.bcorporation.net/en-us/find-a-b-corp/company/warby-parker,high,US only
+Allbirds,allbirds.com,San Francisco,United States,none_known,footwear e-commerce,500-1000,https://www.allbirds.com/pages/careers,,medium,"certified 2016; US-centric"
+Patagonia,patagonia.com,Ventura,United States,none_known,outdoor apparel / e-commerce,1000+,https://www.patagonia.com/careers,,medium,"certified 2011; EU HQ Amsterdam; Berlin is retail store only"
+Ben & Jerry's,benjerry.com,South Burlington,United States,none_known,consumer brand,1000+,,https://www.bcorporation.net/en-us/find-a-b-corp/company/ben-and-jerrys,high,data work largely sits in Unilever/Magnum central teams
+Danone,danone.com,Paris,France,none_known,consumer goods (central data team),10000+,https://careers.danone.com (workday),,medium,"full global B Corp certification per B Lab press release; DACH HQ Frankfurt"
+Nespresso,nespresso.com,Lausanne,Switzerland,none_known,consumer brand / D2C e-commerce,10000+,https://www.nestle.com/jobs (successfactors),,medium,"certified 2022; contested by other B Corps; DE HQ Düsseldorf"
+innocent drinks,innocentdrinks.co.uk,London,United Kingdom,none_known,consumer brand,500-1000,,,medium,certified 2018 per trade press; Coca-Cola owned
+Tony's Chocolonely,tonyschocolonely.com,Amsterdam,Netherlands,none_known,consumer brand,300-500,https://tonyschocolonely.com/careers,,medium,listed by B Lab UK; hybrid Amsterdam
+Fairphone,fairphone.com,Amsterdam,Netherlands,none_known,consumer electronics / e-commerce,100-200,https://www.fairphone.com/careers,https://www.bcorporation.net/en-us/find-a-b-corp/company/fairphone,high,"certified 2015; score 136.8; hybrid Amsterdam"
+Triodos Bank,triodos.com,Zeist,Netherlands,none_known,ethical bank,1000+,,,medium,"certified 2015; German branch Frankfurt"
+Weleda,weleda.com,Arlesheim,Switzerland,none_known,natural cosmetics brand,1000+,,,medium,"certified 2021; German site Schwäbisch Gmünd"
+WeTransfer,wetransfer.com,Amsterdam,Netherlands,none_known,file sharing SaaS,300-500,,,medium,"certified 2020, recertified ~2023; now owned by Bending Spoons, check status"
+Holaluz,holaluz.com,Barcelona,Spain,none_known,energy retail / solar,500-1000,,https://www.bcorporation.net/en-us/find-a-b-corp/company/holaluz,high,certified 2018
+Treedom,treedom.net,Florence,Italy,none_known,tree-planting platform / e-commerce,100-200,,https://www.bcorporation.net/en-us/find-a-b-corp/company/treedom,high,"certified 2014; has German market team"
+OpenClassrooms,openclassrooms.com,Paris,France,none_known,edtech,300-500,,https://www.bcorporation.net/en-us/find-a-b-corp/company/open-classrooms,high,"renewed 2024 to 2027; remote-friendly in France"
+Ekwateur,ekwateur.fr,Paris,France,none_known,energy retail,200-400,,https://www.bcorporation.net/en-us/find-a-b-corp/company/k-wateur,high,recertified 2025
+Younited,younited.com,Paris,France,none_known,fintech (consumer credit),500-1000,,https://www.bcorporation.net/en-us/find-a-b-corp/company/younited,high,"certified April 2025; operates in Germany"
+Partoo,partoo.co,Paris,France,none_known,local marketing SaaS,300-500,,https://www.bcorporation.net/en-us/find-a-b-corp/company/partoo,high,
+Hublo,hublo.com,Paris,France,none_known,healthtech staffing SaaS,100-300,,https://www.bcorporation.net/en-us/find-a-b-corp/company/hublo,high,
+Greenly,greenly.earth,Paris,France,none_known,carbon accounting SaaS,200-400,,https://www.bcorporation.net/en-us/find-a-b-corp/company/greenly,high,certified 2022; expanding in Germany
+Sweep,sweep.net,Montpellier,France,none_known,carbon management SaaS,100-200,,https://www.bcorporation.net/en-us/find-a-b-corp/company/sweep,high,"recertified 2025; engineering roles ~98% remote Europe"
+Swile,swile.co,Montpellier,France,none_known,HR fintech / employee benefits,500-1000,https://www.welcometothejungle.com/en/companies/swile (wttj),https://www.bcorporation.net/en-us/find-a-b-corp/company/swile,high,certified Dec 2025
+Cycloid,cycloid.io,Paris,France,none_known,internal developer platform SaaS,<100,,https://www.bcorporation.net/en-us/find-a-b-corp/company/cycloid-sas,high,certified May 2025
+Frontify,frontify.com,St. Gallen,Switzerland,none_known,brand management SaaS,300-500,,https://www.bcorporation.net/en-us/find-a-b-corp/company/frontify-ag,high,certified Nov 2025
+Mitiga Solutions,mitigasolutions.com,Barcelona,Spain,none_known,climate risk SaaS,<100,,https://www.bcorporation.net/en-us/find-a-b-corp/company/mitiga-solutions,high,
+Ecochain,ecochain.com,Amsterdam,Netherlands,none_known,LCA software,50-100,,https://www.bcorporation.net/en-us/find-a-b-corp/company/eco-chain-technologies-bv,high,certified June 2025
+Sparqle,sparqle.com,Amsterdam,Netherlands,none_known,last-mile delivery platform,<100,,https://www.bcorporation.net/en-us/find-a-b-corp/company/sparqle,high,
+Seenons,seenons.com,Amsterdam,Netherlands,none_known,waste marketplace,100-200,,https://www.bcorporation.net/en-us/find-a-b-corp/company/seenons-bv,high,
+Klimate,klimate.co,Aarhus,Denmark,none_known,carbon removal platform,<100,,https://www.bcorporation.net/en-us/find-a-b-corp/company/klimate,high,
+Startnext,startnext.com,Dresden,Germany,none_known,crowdfunding platform,<100,,https://www.bcorporation.net/en-us/find-a-b-corp/company/startnext-crowdfunding-gmbh,high,
+Ecologi,ecologi.com,London,United Kingdom,none_known,climate action SaaS,50-100,,https://www.bcorporation.net/en-us/find-a-b-corp/company/ecologi,high,"remote UK/EU roles; data engineer posting (Power BI gold layer) closed mid-2026"
+Wagestream (Stream),wagestream.com,London,United Kingdom,none_known,fintech (earned wage access),300-500,careers.wagestream.com (teamtailor),https://www.bcorporation.net/en-us/find-a-b-corp/company/wagestream,high,"has posted senior analytics engineer (dbt/Snowflake, £75-90k); London hybrid; Spain office"
+Gousto,gousto.co.uk,London,United Kingdom,none_known,meal-kit e-commerce,1000+,jobs.smartrecruiters.com/Gousto1 (smartrecruiters),https://www.bcorporation.net/en-us/find-a-b-corp/company/gousto,high,"analytics engineers embedded in product teams (dbt Core); London hybrid"
+Bloom & Wild,bloomandwild.com,London,United Kingdom,none_known,flower e-commerce,300-500,jobs.lever.co/bloomon (lever),https://www.bcorporation.net/en-us/find-a-b-corp/company/bloom-wild-group,high,"certified Dec 2023; has analytical engineering team; Amsterdam office (bloomon); London hybrid"
+Oddbox,oddbox.co.uk,London,United Kingdom,none_known,produce subscription e-commerce,100-200,,https://www.bcorporation.net/en-us/find-a-b-corp/company/oddbox,high,has posted analytics engineer (London hybrid)
+Olio,olioapp.com,London,United Kingdom,none_known,food-sharing app,50-100,,https://www.bcorporation.net/en-us/find-a-b-corp/company/olio-exchange,high,"certified 2022; historically remote-first"
+Huel,huel.com,Tring,United Kingdom,none_known,D2C nutrition brand,300-500,careers.huel.com (teamtailor-style),https://www.bcorporation.net/en-us/find-a-b-corp/company/huel-limited,high,"certified 2023; lead/senior data engineer roles; hybrid; ships to Germany"
+Abel & Cole,abelandcole.co.uk,London,United Kingdom,none_known,grocery e-commerce,500-1000,,https://www.bcorporation.net/en-us/find-a-b-corp/company/abel-cole,high,certified 2018
+Zero,zero.app,London,United Kingdom,none_known,fintech (climate bank app),<100,,https://www.bcorporation.net/en-us/find-a-b-corp/company/zero-fintech-group-plc,high,certified July 2024
+Griffin,griffin.com,London,United Kingdom,none_known,banking-as-a-service,100-200,,,medium,"certified 2024 per company blog and Capsule B Corp 30"
+10x Banking,10xbanking.com,London,United Kingdom,none_known,core banking SaaS,500-1000,,,medium,on Capsule B Corp 30 2025
+Abundance Investment,abundanceinvestment.com,London,United Kingdom,none_known,green investment platform,<100,,,medium,on Capsule B Corp 30 2025
+Zuto,zuto.com,Macclesfield,United Kingdom,none_known,car finance marketplace,300-500,,,medium,on Capsule B Corp 30 2025
+Urban Jungle,urbanjungle.insure,London,United Kingdom,none_known,insurtech,<100,,,medium,on Capsule B Corp 30 2025
+Provenance,provenance.org,London,United Kingdom,none_known,sustainability claims SaaS,<100,,,medium,on Capsule B Corp 30 2025
+TrustedHousesitters,trustedhousesitters.com,Brighton,United Kingdom,none_known,pet-sitting marketplace,200-300,,https://www.bcorporation.net/en-us/find-a-b-corp/company/trusted-housesitters-limited,high,"certified Oct 2024; remote-first culture"
+Much Better Adventures,muchbetteradventures.com,London,United Kingdom,none_known,travel marketplace,<100,,,medium,on Capsule B Corp 30 2025
+Evergreen Life,evergreen-life.co.uk,Manchester,United Kingdom,none_known,healthtech app,<100,,,medium,on Capsule B Corp 30 2025
+Carbonplace,carbonplace.com,London,United Kingdom,none_known,carbon credit platform (fintech),<100,,https://www.bcorporation.net/en-us/find-a-b-corp/company/carbonplace,high,certified Aug 2024
+Earthly,earthly.org,London,United Kingdom,none_known,nature-based solutions marketplace,<100,,https://www.bcorporation.net/en-us/find-a-b-corp/company/earthly,high,certified 2020
+Algbra,algbra.com,London,United Kingdom,none_known,fintech (ethical banking),<100,,https://www.bcorporation.net/en-us/find-a-b-corp/company/algbra-group-limited,high,
+Twig,twig.money,London,United Kingdom,none_known,fintech (resale payments),<100,,,medium,certified 2022 per press release
+Tribepad,tribepad.com,Sheffield,United Kingdom,none_known,recruitment SaaS,100-200,,https://www.bcorporation.net/en-us/find-a-b-corp/company/tribepad,high,
+Good Energy,goodenergy.co.uk,Chippenham,United Kingdom,none_known,energy retail,300-500,,,medium,"certified 2024 at group level; new owner since 2025, check status"
+Crisp,gocrisp.com,Brooklyn,United States,none_known,retail data SaaS,200-400,ats.rippling.com/crisp-careers (rippling),,medium,"job ads say B Corp certified; hiring analytics engineers (dbt/BigQuery); remote US mostly"
+Netguru,netguru.com,Poznań,Poland,none_known,software consultancy,500-1000,,,medium,"B Corp per company blog; remote-first in Europe; data engineering practice"
+Thrive Market,thrivemarket.com,Los Angeles,United States,none_known,grocery e-commerce,1000+,,,medium,certified B Corp per company; US only
