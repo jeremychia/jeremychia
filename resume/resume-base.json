@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "base",
-    "lastUpdated": "2026-11-30"
+    "lastUpdated": "2026-12-01"
   },
   "header": {
     "name": "Jeremy Jerome Chia",
@@ -19,35 +19,26 @@
   "summary": "Senior Analytics Engineer with 6+ years of experience bridging finance and data engineering across APAC and Europe. Specialises in dbt, BigQuery, and Snowflake to build scalable data models and analytics infrastructure that drive measurable business impact. Chartered Accountant background provides deep expertise in finance data domains, controls, and reporting.",
   "experience": [
     {
-      "title": "Senior Analytics Engineer, Group Finance",
-      "company": "Vinted GmbH",
-      "location": "Berlin, Germany",
-      "startDate": "Aug 2026",
-      "endDate": "Present",
-      "bullets": [
-        "Reconcile cash positions and payment data with Treasury and Accounting.",
-        "Remove double-counted costs and fix accrual logic that affects month-end close.",
-        "Propose accounting rules and build them into finance data models with Finance and Tax teams.",
-        "Automate close exports and manual checks, reducing Finance's reliance on hand-run builds.",
-        "Build visibility into finance data checks so hidden failures and errors surface."
-      ]
-    },
-    {
-      "title": "Senior Analytics Engineer, Shipping Finance",
+      "title": "Senior Analytics Engineer, Finance",
       "company": "Vinted GmbH",
       "location": "Berlin, Germany / Vilnius, Lithuania",
       "startDate": "Aug 2023",
-      "endDate": "Mar 2026",
+      "endDate": "Present",
       "bullets": [
-        "Own end-to-end finance-ready shipping cost and revenue models in dbt, BigQuery, and Looker — used as the single source of truth by Finance Ops and Group Reporting throughout month-end close.",
+        "Owned end-to-end finance-ready shipping cost and revenue models in dbt, BigQuery, and Looker — used as the single source of truth by Finance Ops and Group Reporting throughout month-end close.",
         "Designed and implemented layered data quality controls — dbt tests, reconciliations, anomaly detection — reducing misstatement risk by 90% on €40m of exposure and giving Finance a reliable data foundation.",
         "Embedded a risk-based control framework into core datasets, detecting carrier billing discrepancies and recovering €1.6m in overcharges.",
+        "Removed €1.45m of double-counted carrier cost before month-end close, and froze closed months so a data fix can never rewrite a reported period.",
+        "Proposed 16 accounting and VAT rules that accounting, tax, treasury and FP&A adopted. Brought 1.5m missing UK card payments into reconciliation, matching the £40.95m source total.",
+        "Fixed a defect in the core billing service that misfiled ~44k invoice lines a month, correcting the error at its source instead of patching it downstream.",
         "Built and extended monitoring and observability including a full redesign of invoice completeness alerting, delivering faster and more actionable signals for Finance and cutting time-to-detect data issues.",
+        "Built partition-limit monitoring across 337 tables that sends alerts for 121 at-risk models to each owning team. Wrote a linter rule, now enforced in every dbt project, that found 30 data tests in 7 projects that had never run.",
         "Optimised BigQuery workloads and storage patterns, cutting pipeline runtimes by 75% and reducing query volume by 1.5TB/day through incremental model redesign, cutting compute costs by 15% while maintaining SLAs.",
-        "Designed and facilitated the first cross-functional workshop between VGo DSA, VGo Finance Operations, and Group Finance, producing shared alignment on priorities and earning praise from all participants.",
+        "Rewrote a fees model that ran out of memory, cutting it from 156 to 17.2 slot-hours a day. Led an exchange-rate incident and wrote the RFC that gives regulated consumers one source of truth for rates.",
+        "Automated 5 month-end close exports and 3 manual checks, and turned on continuous deployment for the finance dbt project.",
         "Raised dbt unit test coverage from <1% to 50%+ in the vgo_finance domain in four weeks using agentic AI for test data generation; authored a reusable testing guide independently adopted by teammates.",
-        "Partner with Finance to translate plain-language requirements and definitions into documented metrics and data models, enabling self-serve analysis and smoother change management when logic evolves.",
-        "Presented analytics testing strategy at Forward Data Conference (Paris, Nov 2025) and Data Maker's Fest (Porto, May 2026); moderated and hosted dbt Community Meetup at Vinted Berlin (Sep 2025) and presented at MDS Fest 3.0 (May 2025)."
+        "Partnered with Finance to translate plain-language requirements and definitions into documented metrics and data models, enabling self-serve analysis and smoother change management when logic evolves.",
+        "Designed and facilitated the first cross-functional workshop between VGo DSA, VGo Finance Operations, and Group Finance, producing shared alignment on priorities and earning praise from all participants."
       ]
     },
     {
@@ -154,6 +145,7 @@
     }
   ],
   "talks": [
+    { "title": "Moderator: Analytics Engineering Career Panel", "event": "dbt Community Meetup, Vinted Berlin", "location": "Berlin, Germany", "year": "Sep 2026" },
     { "title": "Analytics Testing Strategy", "event": "Data Maker's Fest", "location": "Porto, Portugal", "year": "May 2026" },
     { "title": "Analytics Testing Strategy", "event": "Forward Data Conference", "location": "Paris, France", "year": "Nov 2025" },
     { "title": "Talk Moderator and Host: Cost Optimisation", "event": "dbt Community Meetup, Vinted Berlin", "location": "Berlin, Germany", "year": "Sep 2025" },
