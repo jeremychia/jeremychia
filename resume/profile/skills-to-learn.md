@@ -4,7 +4,7 @@ Tools and frameworks flagged as gaps across job applications — prioritised by 
 
 | Skill | Why | First flagged | Times seen |
 |-------|-----|--------------|------------|
-| Databricks | Lakehouse platform (Unity Catalog, Delta Lake ecosystem); required in LEGO, Riverty, Decathlon, and preferred in Quality Group | 2026-04-08 (LEGO) | 4 |
+| Databricks | Lakehouse platform (Unity Catalog, Delta Lake ecosystem); required in LEGO, Riverty, Decathlon, and preferred in Quality Group | 2026-04-08 (LEGO) | 5 |
 | Airbyte | Open-source ingestion alternative to Fivetran; required in Pergolux, Smoobu, 1komma5grad | 2026-04-22 (Pergolux) | 3 |
 | Soda Core | Named explicitly in JD requirements; Jeremy's quality tooling is dbt-native (dbt tests, Elementary) | 2026-06-23 (Lovehoney Group) | 1 |
 | Dagster | Modern orchestrator (alternative to Airflow); required in Almedia, Wolt Merchant; preferred in several others | 2026-06-20 (Almedia) | 2 |

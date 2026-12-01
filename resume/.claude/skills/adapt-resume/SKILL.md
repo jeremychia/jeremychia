@@ -503,3 +503,9 @@ The checker consistently shows ~4–5 LU more available than the renderer actual
 ### Duplicate bullet risk during iteration (from 2026-06-20 session)
 
 When rewriting orphan bullets across multiple iterations, it's easy to end up with two bullets expressing the same fact under different phrasing. **After each iteration that adds or rewrites a bullet, scan all bullets in the same role for semantic duplicates.** The adapted JSON for just-dice had exactly this error (two Keppel bullets both describing cross-functional reporting across 300 entities) — caught and fixed post-session.
+
+### Current role and public repo (from 2026-11-30 session)
+
+- `resume-base.json` can be out of date. Before Step 5, confirm the latest role's end date with the user. Newer work evidence lives in the separate `brag` repo, cloned next to this repo.
+- This repo is public. Evidence from private sources must not carry confidential detail into any file here: no internal ticket ids, incidents, tax or accounting errors, or partner figures.
+- The length checker can report GREEN while the PDF runs to 2 pages (seen at 65–67 LU with two entries for one employer). Trust the renderer's page count.

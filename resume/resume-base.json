@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "base",
-    "lastUpdated": "2026-05-09"
+    "lastUpdated": "2026-11-30"
   },
   "header": {
     "name": "Jeremy Jerome Chia",
@@ -18,6 +18,20 @@
   },
   "summary": "Senior Analytics Engineer with 6+ years of experience bridging finance and data engineering across APAC and Europe. Specialises in dbt, BigQuery, and Snowflake to build scalable data models and analytics infrastructure that drive measurable business impact. Chartered Accountant background provides deep expertise in finance data domains, controls, and reporting.",
   "experience": [
+    {
+      "title": "Senior Analytics Engineer, Group Finance",
+      "company": "Vinted GmbH",
+      "location": "Berlin, Germany",
+      "startDate": "Aug 2026",
+      "endDate": "Present",
+      "bullets": [
+        "Reconcile cash positions and payment data with Treasury and Accounting.",
+        "Remove double-counted costs and fix accrual logic that affects month-end close.",
+        "Propose accounting rules and build them into finance data models with Finance and Tax teams.",
+        "Automate close exports and manual checks, reducing Finance's reliance on hand-run builds.",
+        "Build visibility into finance data checks so hidden failures and errors surface."
+      ]
+    },
     {
       "title": "Senior Analytics Engineer, Shipping Finance",
       "company": "Vinted GmbH",
