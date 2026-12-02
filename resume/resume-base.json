@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "base",
-    "lastUpdated": "2026-11-30"
+    "lastUpdated": "2026-12-02"
   },
   "header": {
     "name": "Jeremy Jerome Chia",
@@ -16,7 +16,7 @@
       "linkedin": { "label": "linkedin.com/in/jjchia", "url": "https://linkedin.com/in/jjchia" }
     }
   },
-  "summary": "Senior Analytics Engineer with 6+ years of experience bridging finance and data engineering across APAC and Europe. Specialises in dbt, BigQuery, and Snowflake to build scalable data models and analytics infrastructure that drive measurable business impact. Chartered Accountant background provides deep expertise in finance data domains, controls, and reporting.",
+  "summary": "I'm an accountant turned analytics engineer, from Singapore and based in Berlin, with finance data work across APAC and Europe. I build finance data products that people can trust and explore for themselves, and I do my best work with clear goals and the autonomy to decide how.",
   "experience": [
     {
       "title": "Senior Analytics Engineer, Group Finance",
@@ -25,11 +25,12 @@
       "startDate": "Aug 2026",
       "endDate": "Present",
       "bullets": [
-        "Reconcile cash positions and payment data with Treasury and Accounting.",
-        "Remove double-counted costs and fix accrual logic that affects month-end close.",
-        "Propose accounting rules and build them into finance data models with Finance and Tax teams.",
-        "Automate close exports and manual checks, reducing Finance's reliance on hand-run builds.",
-        "Build visibility into finance data checks so hidden failures and errors surface."
+        "Gave Treasury numbers they trust: interest matched to the cent by country, and 1.5m missing UK payment rows reconciled.",
+        "Turned accounting and tax judgment into data rules that five finance teams agreed, most traced to their standard (IAS 37, EU VAT).",
+        "Aligned VAT with EU place-of-supply rules at the source, approved by Tax, by auditing every VAT rate and proposing one rate table.",
+        "Moved data quality from after the close to daily: a status view across 1,500+ finance checks exposed failures latest results hid.",
+        "Cut manual effort in month-end close by automating 5 exports and turning 3 manual checks into dbt tests.",
+        "Kept about €1.5m of double-counted carrier cost out of the August close by de-duplicating it against the ledger."
       ]
     },
     {
