@@ -197,15 +197,24 @@ What CAN flex per application: which projects/bullets are surfaced, their orderi
 
 ### Adapt
 
-**Summary:** Rewrite using Layer B insights. Apply seniority framing from Step 1:
-- Autonomous IC signal → open with outcomes and scale; make the first sentence a quantified result
-- Manager-adjacent signal → open with cross-functional influence or team multiplier
-- Loss aversion signal → open with risk reduction or reliability win
-- Ambition signal → open with scale and impact
+**Summary:** Write it in Jeremy's own first-person voice, plain and purpose first (see the base summary). Use Layer B insights to choose the emphasis, not to turn it into a credentials list. Include, in this order:
+1. Who he is and where from: accountant turned analytics engineer, from Singapore and based in Berlin, with work across APAC and Europe (the international dimension, kept in every application).
+2. What he builds and for whom, tied to the JD's internal customer (e.g. finance data products people can trust and explore for themselves).
+3. The working environment he does best in: clear goals and the autonomy to decide how. Keep this for roles whose JD signals autonomy; drop it for roles that signal tight process.
 
-Max 3 sentences. Each sentence under 20 words. No personal pronouns. No sentence lists more than two things — split if needed.
+Max 3 sentences. Do not repeat a bullet's result in the summary. A result that already sits in the bullets reads as random in the summary. No sentence lists more than two things.
 
-**Experience bullets:** Apply primacy bias — the first bullet of each role must directly address the JD's top-listed responsibility or biggest repeated theme. Reorder bullets by JD relevance. Lightly rephrase (word choice, emphasis) but preserve the underlying fact. Keep at least 2 bullets per role.
+**Experience bullets:** Apply primacy bias — the first bullet of each role must directly address the JD's top-listed responsibility or biggest repeated theme. Order bullets by the JD's own signal order (e.g. Finom: Treasury partnership, then rules and domain, then reconciliation, then controls and close). Lightly rephrase (word choice, emphasis) but preserve the underlying fact. Keep at least 2 bullets per role.
+
+**Bullet style for the current role (agreed 2026-12-02):**
+- **Outcome first, method second (XYZ).** Open with the change caused, in the reader's language (trusted numbers, rules the business agreed, failures made visible), then add the method with "by ..." (e.g. "by sizing each change in the data first", "by de-duplicating it against the ledger"). Use a baseline where one exists (e.g. €133k instead of €67k) because it answers "is that a lot?".
+- **Abstract enough for impact, with one anchor.** Each bullet states the larger outcome and carries one proof point. Without an anchor the line is an unverifiable claim.
+- **Round, do not over-specify.** Use 1.5m, about €1.5m, 1,500+, "most", not 1,528,366, €1.45m, 1,514, "14 of 16". Keep small counts exact when they are easy to check (5 exports, 3 checks). Do not list a count the source cannot back up (the 16 rules did not tie out to the evidence table).
+- **Drop detail that is not worth highlighting** (e.g. "all 29 nights"). Prefer a timespan or a comparison over a raw row count ("missing since June").
+- **One line per bullet.** If a bullet wraps by a few words, cut words, not meaning. Verify with the rendered PDF text.
+- **Frame honestly.** The rules work is analytics and finance bridging (turning accounting and tax judgment into data rules that Accounting, Tax, Treasury, FP&A and Finance Control agree). Do not call it analytics-and-backend collaboration; use a separate source-fix bullet for that.
+- **Do not claim an open finding as a win.** If Tax or another owner has not confirmed it (e.g. the UK-fees-billed-with-French-VAT finding), leave it out or word it as "found".
+- **Check every claim against the brag repo** before it goes in, including method clauses ("sizing each change first" is true for some rules, not all).
 
 Apply the **peak-end rule**: the last bullet of the most recent role must also be strong — a quantified result, not a process description.
 
@@ -230,9 +239,10 @@ Apply **fluency**: short declarative sentences over long compound ones. Lead met
 After writing the JSON, review every line of the summary and all bullets against this checklist. Fix any failures before moving to Step 6.
 
 **Summary checklist — fail any of these and rewrite:**
-- [ ] Sentence 1 contains a quantified result or a named scale signal
-- [ ] No sentence exceeds 20 words
-- [ ] No personal pronouns (I, my, me, we, our)
+- [ ] First person, in Jeremy's own voice (updated 2026-11-30 and 2026-12-02; this replaces the old no-pronoun rule)
+- [ ] Includes the international dimension (Singapore, Berlin, APAC and Europe)
+- [ ] Includes the autonomy line when the JD signals autonomy
+- [ ] Does not repeat a result already in the bullets
 - [ ] No sentence lists more than two things with commas
 - [ ] Does not open with "Experienced", "Seasoned", "Results-driven", or any other throat-clearing adjective
 
@@ -509,3 +519,10 @@ When rewriting orphan bullets across multiple iterations, it's easy to end up wi
 - `resume-base.json` can be out of date. Before Step 5, confirm the latest role's end date with the user. Newer work evidence lives in the separate `brag` repo, cloned next to this repo.
 - This repo is public. Evidence from private sources must not carry confidential detail into any file here: no internal ticket ids, incidents, tax or accounting errors, or partner figures.
 - The length checker can report GREEN while the PDF runs to 2 pages (seen at 65–67 LU with two entries for one employer). Trust the renderer's page count.
+
+### Bullet and summary wording (from 2026-12-02 session, Finom)
+
+- Bullets lead with the outcome, then the method. See "Bullet style for the current role" in Step 5. An honest impact review of the bullets helped: the interest accrual (double credit of €133k instead of €67k), the UK payments gap and the €1.5m carrier cost have real baselines. The VAT change is small in euros (1,333 of 156,834 transactions, €1.31 of VAT), so frame it as correctness and compliance, not money. Rule adoption shows influence, not impact, so pair it with a method.
+- Pasted Google XYZ guidance (Laszlo Bock, 2014): "Accomplished X as measured by Y by doing Z", with a baseline. Use it as a tool, not a template. It pulls against the preference for rounded figures, so round the Y.
+- A bullet that wraps by one or two words costs a page. After every wording change, run the renderer and read the PDF page count and text (`pdfinfo`, `pdftotext -layout`) instead of trusting the checker.
+- The summary keeps the international dimension and the autonomy line, and does not repeat a bullet result.

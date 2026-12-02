@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "base",
-    "lastUpdated": "2026-12-01"
+    "lastUpdated": "2026-12-02"
   },
   "header": {
     "name": "Jeremy Jerome Chia",
@@ -16,7 +16,7 @@
       "linkedin": { "label": "linkedin.com/in/jjchia", "url": "https://linkedin.com/in/jjchia" }
     }
   },
-  "summary": "Senior Analytics Engineer with 6+ years of experience bridging finance and data engineering across APAC and Europe. Specialises in dbt, BigQuery, and Snowflake to build scalable data models and analytics infrastructure that drive measurable business impact. Chartered Accountant background provides deep expertise in finance data domains, controls, and reporting.",
+  "summary": "I'm an accountant turned analytics engineer, from Singapore and based in Berlin, with finance data work across APAC and Europe. I build finance data products that people can trust and explore for themselves, and I do my best work with clear goals and the autonomy to decide how.",
   "experience": [
     {
       "title": "Senior Analytics Engineer, Finance",
