@@ -33,7 +33,8 @@
       "Kept the two Vinted periods separate; April to July 2026 is not documented.",
       "Left the 15% compute cost claim out until its scope is confirmed.",
       "Dropped the community and talks sections to stay on one page.",
-      "No Databricks, ETL, lineage, ERP or CI/CD claims added."
+      "No Databricks, ETL, lineage, ERP or CI/CD claims added.",
+      "2026-12-02: rewrote Vinted bullets outcome-first; removed the double-counted carrier cost claim; added VAT bullet as the lead example."
     ]
   },
   "header": {
@@ -55,7 +56,7 @@
       }
     }
   },
-  "summary": "I'm an accountant turned analytics engineer. I build finance data products that people can trust and explore for themselves. At Vinted, that has meant removing €1.45m of double-counted carrier cost before a month-end close.",
+  "summary": "I'm an accountant turned analytics engineer, from Singapore and based in Berlin, with finance data work across APAC and Europe. I build finance data products that people can trust and explore for themselves, and I do my best work with clear goals and the autonomy to decide how.",
   "experience": [
     {
       "title": "Senior Analytics Engineer, Group Finance",
@@ -64,12 +65,12 @@
       "startDate": "Aug 2026",
       "endDate": "Present",
       "bullets": [
-        "Reconciled cash positions and matched a new balance-based interest accrual, split by country, to Treasury to the cent.",
-        "Added 1.5m missing UK card payment and refund rows to the payments reconciliation, matching the source total.",
-        "Removed €1.45m of double-counted carrier cost, both invoiced and accrued, before the August month-end close.",
-        "Got 16 proposed accounting rules adopted by Accounting, Tax, Treasury, FP&A and Finance Control, 14 as written.",
-        "Cut reliance on hand-run builds by automating 5 month-end close exports and turning 3 manual checks into dbt tests.",
-        "Exposed failures that latest results had hidden, with a daily status view across 1,514 finance data checks."
+        "Gave Treasury numbers they trust: interest matched to the cent by country, and 1.5m missing UK payment rows reconciled.",
+        "Turned accounting and tax judgment into data rules that five finance teams agreed, most traced to their standard (IAS 37, EU VAT).",
+        "Aligned VAT with EU place-of-supply rules at the source, approved by Tax, by auditing every VAT rate and proposing one rate table.",
+        "Moved data quality from after the close to daily: a status view across 1,500+ finance checks exposed failures latest results hid.",
+        "Cut manual effort in month-end close by automating 5 exports and turning 3 manual checks into dbt tests.",
+        "Kept about €1.5m of double-counted carrier cost out of the August close by de-duplicating it against the ledger."
       ]
     },
     {
