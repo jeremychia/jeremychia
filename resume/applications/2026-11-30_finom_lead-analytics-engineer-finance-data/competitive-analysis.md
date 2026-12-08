@@ -80,7 +80,7 @@ Finance work is part of that cost: reconciliations, the month-end close and repo
 | **Customers** | More than 300,000 | More than 750,000, in 8 countries | 767,000 | About 800,000 small businesses (company's own claim) |
 | **Licence** | Electronic money | **Bank (since November 2026)** | Bank | None; software only |
 | **Main strength** | Account and bookkeeping in one app; focus on AI | Size; profitable since 2023; now a bank | International payments; many currencies; strong brand | Recommended by accountants; detailed bookkeeping |
-| **Main weakness** | Not a bank; smaller; profits unclear | Bookkeeping probably less built-in (my guess) | General product, not built for small businesses; customer service complaints (not checked here) | No bank account; depends on banks |
+| **Main weakness** | Not a bank; smaller; profits unclear | Its bookkeeping services so far are mostly in France | General product, not built for small businesses; customer service complaints (not checked here) | No bank account; depends on banks |
 | **Opportunity** | Lending; bookkeeping sold on its own | Lending from 2027 | Selling to its personal customers | Adding payments |
 | **Threat** | Qonto's licence; pressure on prices | Finom and Pennylane in bookkeeping | Regulators; spread across too many markets | Banks adding bookkeeping |
 
@@ -98,9 +98,67 @@ Finance work is part of that cost: reconciliations, the month-end close and repo
 
 ---
 
-## 4. How to use this in the interview
+## 4. What gives Finom an edge
+
+Finom has a few real advantages, but most can be copied. Its edge depends on speed and low costs, not on anything rivals cannot match.
+
+I tested each resource with three questions: is it valuable, is it rare, and is it hard to copy? This is my own judgement. Finom does not publish its costs or how many customers stay, so the cost advantage and the effect of bookkeeping on customers staying are not confirmed.
+
+### Fairly strong advantages
+
+1. **Bookkeeping built into the account.** Finom's bookkeeping reads directly from the bank account, so owners do not need separate software. Once a business keeps its books in Finom, switching means moving years of records, so customers are less likely to leave. Selling bookkeeping on its own also wins customers who keep their current bank. This advantage is narrower than it first looks; see section 5.
+2. **Its own licence and accounts.** Finom runs customer accounts under its own Dutch electronic money licence, without Solaris. This gives it control over costs, product and speed, and a new company would need years to build the same. It is not unique, though, because Qonto and Revolut have full bank licences.
+3. **A low cost per customer.** Finom plans to grow with AI agents rather than more staff. If this works, it can keep prices low and still make money, which matters when customers switch easily. There is no public proof yet, because Finom has not published audited profit figures.
+
+### Helpful but easy to copy
+
+4. **Funding and investors.** About €300m from investors including General Catalyst gives Finom time and money for marketing. Qonto and Revolut have more.
+5. **Speed of launching products.** In 2026 alone, Finom launched an interest account, an AI assistant, access through Claude and ChatGPT, a US dollar fund and lending. A fast pace is a real skill, but each feature can be copied.
+6. **Early access through AI tools.** Being inside Claude and ChatGPT may reach owners where they already work. This edge will probably not last.
+7. **Five countries.** Germany, France, Italy, Spain and the Netherlands give Finom scale. Qonto covers eight.
+
+### What Finom lacks
+
+- **A bank licence:** no €100,000 deposit guarantee, and no lending from deposits. Qonto now has both.
+- **Size:** 300,000 customers, against Qonto's 750,000 and Revolut Business's 767,000.
+- **A strong brand:** Revolut is far better known.
+
+---
+
+## 5. Could Qonto copy Finom's bookkeeping, or buy Finom?
+
+### Qonto is already building bookkeeping
+
+Nothing stops Qonto building bookkeeping, and it is already doing so:
+
+- **2024:** Qonto bought Regate, a French company that automates accounting work for small businesses and accounting firms. Regate's team became a unit building tools for accountants ([TechCrunch](https://techcrunch.com/2024/03/06/flush-with-cash-french-fintech-unicorn-qonto-acquires-regate/), [FinTech Futures](https://www.fintechfutures.com/fintech-start-ups/qonto-snaps-up-finance-automation-start-up-regate-to-bolster-accounting-services)).
+- **July 2026:** Qonto bought the assets of Acasi, a French online accounting firm. It used them to offer certified accounting services inside its own app ([FF News](https://ffnews.com/news/qonto-acquires-acasi-assets-to-launch-integrated-certified-accounting-for-french-smes)).
+
+So Finom's bookkeeping advantage is not that rivals cannot do it. It is narrower:
+
+- **Different countries:** Qonto's accounting services are mostly in France, with some expansion to Spain. I found no German accounting deal. Germany is Finom's home market and Qonto's second-largest.
+- **Different approach:** Qonto's accounting so far works mainly through accountants. Finom sells AI bookkeeping directly to the business owner. Accounting rules differ by country, so each market takes time to build.
+
+Finom's real lead is time: it has bookkeeping built for several countries now. That lead will shrink if Qonto takes its accounting tools beyond France.
+
+### What could stop Qonto buying Finom
+
+I found no sign of talks, so this is my own judgement:
+
+- **Price:** Finom's CEO says the company is close to a €1 billion valuation. That is a large purchase even for Qonto.
+- **Investors:** Finom's investors raised money in 2025 to grow the company, not to sell it early.
+- **Timing:** Qonto has just become a bank and plans to start lending in 2027. A large purchase would compete for its attention.
+- **Merging is hard:** Finom's accounts sit under a Dutch electronic money licence, and its customers' money is held at BNP Paribas. Moving them to Qonto's bank would be a large project, and Qonto spent about a year moving Penta's customers ([TechCrunch](https://techcrunch.com/2023/01/10/qonto-plans-to-move-penta-customers-to-its-platform-by-the-end-of-2023)).
+- **Competition rules:** probably not a blocker. Business banking in Europe has many providers, but a regulator could still review the deal.
+
+Qonto has bought companies before: Penta in Germany, then Regate and Acasi. So a purchase is possible. It is more likely to buy a smaller bookkeeping company in Germany than to buy Finom.
+
+---
+
+## 6. How to use this in the interview
 
 - **Mention it briefly.** Your interviewers know their market. One sentence is enough.
 - **Link it to the role.** For example: "With this much competition, the cost of serving each customer matters. Every reconciliation done by hand adds to that cost. That's where I'd focus the finance data plan first."
+- **Link Finom's edge to the role.** Its two strongest advantages are built-in bookkeeping and a low cost per customer. Both depend on correct finance data. For example: "The bookkeeping product and a lean cost base are only as good as the finance data underneath them."
 - **Ask this question:** "Does Finom plan to apply for a banking licence? If so, how does that change what finance data needs to be traceable today?"
 - **Avoid** saying Finom is behind Qonto, and do not mention the Glassdoor score.
