@@ -185,13 +185,15 @@ Under EU rules on digital resilience (DORA), it must also report major IT incide
 
 If they ask what you would build first, give this order. It is based on risk and on what other work depends on.
 
-1. **The customer balance ledger and the safeguarding reconciliation.** Everything else depends on balances being right, and these carry the regulatory risk.
+**First, find out what already exists.** Vladimir's central data team already covers regulatory and safeguarding reporting. So you probably would not build safeguarding reporting from scratch. Map what the central team owns first. Then make sure Finance's reconciliations and the regulatory reports use the same balances. See section 2a of [hiring-manager-prep.md](hiring-manager-prep.md#2a-the-likely-state-of-things-today) for what probably exists today.
+
+1. **The customer balance ledger and the safeguarding reconciliation.** Everything else depends on balances being right, and these carry the regulatory risk. Build on the central team's work rather than next to it.
 2. **Settlement matching and tracking of differences.** This removes most manual reconciliation work. It also reduces false differences in step 1.
 3. **One shared finance data model.** Define customers, accounts, transactions, accounting entries and loans once, in the central data model. Regulatory, month-end and investor reports should all use it.
 4. **Lending data for loss provisions.** Build it while the lending book is still small.
 5. **Automating the month-end close and adding AI agents.** Do this only once the data underneath can be trusted.
 
-**One sentence for the interview:** "I'd start where a wrong number costs money or goes to the regulator: the customer balances and the safeguarding reconciliation, because everything else depends on them."
+**One sentence for the interview:** "I'd first map what the central team already covers, so Finance and regulatory reporting use the same balances. Then I'd start on the most manual reconciliation."
 
 ---
 

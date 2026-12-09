@@ -118,6 +118,51 @@ Both mean more reconciliations. He wants these handled by data, not by people. T
 
 ---
 
+## 2a. The likely state of things today
+
+**Summary:** if you are Finom's first dedicated finance data hire, Finance probably runs mostly by hand, on a data platform that has only just changed. This section is worked out from the job description's wording, so treat each point as a guess to check.
+
+**Be careful with "first".** The job description says you would support an existing "corporate finance data partner". So someone already works on finance data for corporate finance and investor reporting.
+
+### What probably exists today
+
+1. **Reconciliation is done by hand.** The job description wants matching, breaks and exceptions "handled systematically rather than by hand". That means they mostly are not today. Finom also has a whole Reconciliation team. Teams are rarely staffed for work that is automated. Expect spreadsheets, bank portals and perhaps a basic vendor tool.
+2. **Treasury data barely exists.** The job description says "build out treasury data: positions, cash flows and liquidity". "Build out" usually means little is there today. Treasury probably works from bank statements and spreadsheets, without a trusted daily view of cash.
+3. **The month-end close runs on manual exports.** You would support Accounting with "data, checks and integrations behind their close", and build "integrations with the systems Finance uses". This suggests the accounting system is not yet connected to the data platform. Accountants probably download exports and rebuild numbers in Excel.
+4. **Different teams use different numbers.** The job description asks for "one shared model and set of definitions" with the corporate finance partner. Companies usually ask for this when investor reports and the accounts do not quite agree.
+5. **The data platform is still settling.** Vladimir moved the company's data from BigQuery to Databricks. Aleksander's profile still lists Airflow, Dataform and BigQuery. Finance data may sit on the old platform, the new one, or both.
+6. **History is split across the Solaris switch.** Customer accounts used to sit with Solaris and now sit on Finom's own system. Trends, balances and reconciliations must join two systems with different formats. This is a common source of differences nobody can explain.
+7. **New products arrived before the finance data did.** Lending, the interest account and the US dollar fund all launched in 2026. The finance work for each was probably set up by hand to meet the launch date. Lending carries the most risk, because loss provisions need loan-level history.
+8. **Some of this already belongs to the central team.** Vladimir's profile says his shared definitions already cover regulatory and safeguarding reporting. Finom has also advertised a separate regulatory reporting role. So you probably would not build safeguarding reporting from scratch. You would connect Finance's reconciliations to what exists, without creating a second version.
+9. **The finance team may be unsettled.** This is weak evidence. A few Glassdoor reviews mention weak management in Finance. Finom also plans to grow with AI agents rather than more staff, which suggests a small, busy finance team. Processes may depend on one or two people who know how things work.
+10. **The role may have changed shape.** A "Senior Analytics Engineer, Finance Data" listing appeared earlier, and this role is advertised as "Lead". Either the earlier role went unfilled, or the scope grew, perhaps with lending. Ask about it.
+
+### What this means for how you present yourself
+
+- **Lead with Tourlane as well as Vinted.** At Tourlane you were the only finance data person. You owned the roadmap and worked as product manager, analyst and engineer at once. That is the closest match to this job. Vinted proves precision; Tourlane proves you can start from nothing.
+- **Use your consulting years.** At LucaNet you worked with 11 finance teams. You learned how their processes ran and took each project from requirements to go-live. That matches their wish for someone who works "like a consultant to the business".
+- **Have a first 90 days answer that does two things at once:**
+  - **One quick, visible win** to earn trust, such as automating the worst manual export in the close or one painful reconciliation.
+  - **The foundation, built alongside it:** one model of accounts, transactions and accounting entries, connected to Vladimir's central model rather than built next to it.
+- **Do not open with AI agents.** On top of manual processes, agents only automate the mess.
+
+### Risks for you
+
+- **Too much demand on day one.** Treasury, Reconciliation, Accounting and corporate finance will all want your time. You will need to say no early, with reasons. Unclear, shifting requests drain you, so ask how priorities are set.
+- **Two sides to answer to.** You would report to the central data team but serve Finance. Ask who decides when the two disagree.
+- **No peer.** You may have nobody to debate finance data design with, and you work best with one or two peers.
+- **Pressure to add AI agents too early.** Finom talks about agents a lot. Ask what is expected in the first six months.
+
+### Questions that confirm the state
+
+- "Who reconciles today, with what tools, and how many differences are fixed by hand each week?"
+- "Where does Finance data live after the move to Databricks, and is the accounting system connected?"
+- "What does the central team already own in safeguarding and regulatory reporting?"
+- "This role was advertised as Senior before. What changed?"
+- "What has the corporate finance data partner already built, and where do the numbers disagree?"
+
+---
+
 ## 3. What they will test
 
 ### Understanding of finance processes (Vladimir)
