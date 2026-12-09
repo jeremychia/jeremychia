@@ -354,7 +354,7 @@ Start with one fact about their business and one statement about what you do. Do
 
 ## 8. Finom and its competitors
 
-**Summary:** Finom is growing fast, but it is still a challenger. Its closest rival, Qonto, has just become a full bank. Finom also now has more products to reconcile on its own records.
+**Summary:** Finom is growing fast, but it is still a challenger. Its closest rival, Qonto, has just become a full bank. Large accounting software groups, Cegid and Visma, now sell business accounts too. Finom also now has more products to reconcile on its own records.
 
 **Finom today** (sources: [TechCrunch](https://techcrunch.com/2025/06/23/smb-focused-finom-closes-e115m-as-european-fintech-heats-up), [Börsen-Zeitung](https://www.boersen-zeitung.de/banken-finanzen/finom-koedert-selbstaendige-und-kmu-mit-buchhaltungsangebot), [The Paypers](https://thepaypers.com/fintech/news/finom-launches-sme-overdraft-and-credit-card-in-germany-netherlands)):
 
@@ -378,11 +378,15 @@ Start with one fact about their business and one statement about what you do. Do
 |---|---|---|---|
 | Finom | More than 300,000 | Electronic money | Account, invoicing and AI bookkeeping in one app |
 | Qonto | More than 750,000, in 8 countries | **Full bank (since November 2026)**; profitable | Closest rival; lending from 2027 |
-| Revolut Business | 767,000 | Bank | International payments and many currencies |
-| Pennylane | About 800,000 small businesses (company's own claim) | None; software only | Bookkeeping recommended by accountants, mainly in France |
-| Shine | About 420,000 (from a secondary source) | Payment firm | French freelancers |
+| Cegid's Shine group (Shine, Kontist, sevDesk) | Over 400,000 direct (claimed) | Shine: payment firm; Kontist: account at Solaris | Account and bookkeeping in Germany, France, the Netherlands and Spain |
+| Visma (Holded, Accountable) | Holded: almost 1 million in Spain (claimed) | Accounts through partners | Accounting software with a built-in account |
+| Revolut Business | 767,000 worldwide (end of 2025) | Bank | International payments and many currencies |
+| Pennylane | Not confirmed; over 55,000 use its account | Own business account | Bookkeeping recommended by accountants, mainly in France |
+| Indy | 650,000–700,000 users (claimed) | Account through Swan | Free account and bookkeeping for French freelancers |
 | Tide | 1.5 million worldwide | German accounts through Adyen | UK company moving into Germany |
-| sevDesk and Lexware Office | Not known | None; software only | Bookkeeping for small German businesses |
+| Lexware | Not known | Account at Solaris | Account sold only with its German bookkeeping software |
+
+**The market has changed:** accounting software groups now sell business accounts too, so the account-plus-bookkeeping bundle is no longer rare. Finom's edge is the combination of its own licence, bookkeeping in five countries, and lending. See [competitive-analysis.md](competitive-analysis.md) for every competitor by country.
 
 **What this means for the role (my judgement):**
 
