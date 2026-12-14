@@ -68,6 +68,8 @@ and the failure cases; this file is what should be in mind by default.
   comment where they apply to one finding.
 - **Verify every claim before writing it.** Assertions that sound right are the ones that
   turn out wrong; check rather than infer, and say when something was not verifiable.
+- **Walk the author through the failure.** The question first, in one plain sentence, then
+  the steps as a numbered list, then who gets hurt, then the fix.
 - **Same length rules as everything else.** 1–3 short lowercase paragraphs per finding:
   what is wrong, the number that proves it, the fix.
 - **A written assertion needs a test behind it.** An invariant in a description that

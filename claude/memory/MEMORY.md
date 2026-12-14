@@ -29,3 +29,4 @@
 - [Name every value, no catch-all else](name-every-value-no-catch-all-else.md) — writing a case, `not in` or var that sorts source values into groups; name each value, send the rest to other, warn on other
 - [What colleagues catch on my PRs](what-colleagues-catch-on-my-prs.md) — self-reviewing before asking for review; what to do when it fires, two matching rows, cost and alerts per run, merge side effects
 - [Coding checklist from team reviews](coding-checklist-from-team-reviews.md) — writing a dbt change, before opening the PR; nine checks from descriptions to scan × runs
+- [Review comments walk through the sequence](review-comments-walk-through-the-sequence.md) — writing any review comment: question first, the failure as numbered steps, who gets hurt, then the fix
