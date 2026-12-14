@@ -31,3 +31,4 @@
 - [Coding checklist from team reviews](coding-checklist-from-team-reviews.md) — writing a dbt change, before opening the PR; nine checks from descriptions to scan × runs
 - [Review comments walk through the sequence](review-comments-walk-through-the-sequence.md) — writing any review comment: question first, the failure as numbered steps, who gets hurt, then the fix
 - [Building a new dbt model](building-a-new-dbt-model.md) — writing a new fact or dim, before the first push: null-safe label comparisons, tests whose parents no task builds, pinned format hooks, dead guards, staging-duplicate tests
+- [Declare data tests on the model](declare-data-tests-on-the-model.md) — about to write a singular dbt test: filtered core test, `relationships_where`, then a generic test of our own, declared under `data_tests:`

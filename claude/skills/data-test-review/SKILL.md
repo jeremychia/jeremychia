@@ -12,6 +12,7 @@ Run these checks on every test a PR adds or changes. Each rule names what to che
 - **Grep for `as <column>`** on every column in the assertion. If the model's own SQL computes the column, the check is logic. Move it to a unit test.
 - **Keep a data test only when the rule depends on what arrives**: a source, a join, a mapping or a seed.
 - **Delete a data test that other checks already imply.** Work out what the column is built from. If upstream tests already cover every input over the same window, the check cannot fail on its own.
+- **Declare each data test on its model as a generic test.** Try a core test with a `where`, then `dbt_utils.relationships_where`, then a small generic test named for its assertion. Split a singular test that labels several problems into one named test per rule.
 
 ## 2. Shift left
 

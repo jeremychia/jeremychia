@@ -95,6 +95,7 @@ and the failure cases; this file is what should be in mind by default.
 - **Give every cross-model test a task that builds all its parents.** Otherwise it never runs; add a one-line `test depends on` ref.
 - **Check what the merge builds and what a re-run of last month gives.** A model that reads a table not yet in production fails on merge.
 - **No data test on what our own sql guarantees.** Unit-test our logic; data-test inputs another team controls.
+- **Declare a data test on its model as a generic test.** Try a filtered core test, then a package test, then a small generic test of our own; a singular file is the last resort.
 - **Join on the id, not on an equal amount.** Two rows with the same amount can share one partner.
 - **Multiply the scan by the number of runs.** Count the bytes and the alerts, and test the table that gets booked.
 - **Prefer a named CTE to a nested subquery.**
