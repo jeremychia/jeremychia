@@ -91,6 +91,8 @@ and the failure cases; this file is what should be in mind by default.
 - **Say what to do when a check fires.** Each test and job description names the action, who acts, and whether it clears by itself.
 - **Update the description in the same commit as the sql.** A description that no longer matches the code misleads every reader.
 - **Delete the new line and run the unit test.** If it still passes, add the mock row that reaches it.
+- **Compare a left-joined label with `is distinct from`, never `!=`.** An unmapped code is null, and `!=` silently drops it.
+- **Give every cross-model test a task that builds all its parents.** Otherwise it never runs; add a one-line `test depends on` ref.
 - **Check what the merge builds and what a re-run of last month gives.** A model that reads a table not yet in production fails on merge.
 - **No data test on what our own sql guarantees.** Unit-test our logic; data-test inputs another team controls.
 - **Join on the id, not on an equal amount.** Two rows with the same amount can share one partner.
