@@ -1,0 +1,266 @@
+{
+  "meta": {
+    "version": "2026-12-18_vinted_manager-dsa-money-movement-revenue-streams",
+    "lastUpdated": "2026-12-18",
+    "targetRole": "Manager of Data Science & Analytics, Money Movement and Revenue Streams",
+    "targetCompany": "Vinted",
+    "jobLocation": "Berlin, Germany",
+    "sourceUrl": "pasted from the Vinted careers page (Greenhouse requisition)",
+    "atsPlatform": "Greenhouse",
+    "alignmentSignal": "Green",
+    "behaviouralInsights": [
+      "Signal ordering: managing four analytics engineers comes first, then Vinted Pay reporting, regulatory reporting and reconciliation. Lead with team multiplier evidence.",
+      "Repetition = fear/desire: accuracy, reproducibility, auditability and controls recur (fear of a wrong filing). Automation and a reusable platform recur (desire to stop rebuilding pipelines).",
+      "Seniority signals: lead a team, own a 3-12 month roadmap, define the target architecture, but contribute hands-on. Player-coach.",
+      "Loss aversion: regulatory deadlines and external submissions. Frame wins as risk reduction.",
+      "Culture signals: honest feedback, pragmatic, data quality champion.",
+      "Absence signals: no years-of-experience bar; a strong senior stepping into leadership is welcome.",
+      "Urgency signal: deadline 4 January and a busy near-term roadmap. Show time-to-value.",
+      "Greenfield vs. fix/scale: scale. Move an existing team from delivery to a reusable platform.",
+      "Velocity vs. rigour: rigour, with pragmatism about quick fixes.",
+      "Internal customer: Finance, Compliance, Treasury, Payments Product and authorities. Auditability and controls.",
+      "Stack lock-in: none named. SQL, Python, testing and CI by concept.",
+      "JD authorship: hiring manager with a specific scope.",
+      "Data team size and maturity: established team of four.",
+      "Domain risk: very high. Regulator exposure on a licensed payments entity.",
+      "Collaboration width: wide. Payments Product, Engineering, Finance, Compliance and neighbouring DSA teams.",
+      "Language gate: none stated.",
+      "Interview process signal: not stated. Internal application, so every claim can be checked with colleagues."
+    ],
+    "adaptationNotes": [
+      "Two Vinted entries, on the candidate's choice: Finance DSA from Aug 2026, Vinted Go shipping finance Aug 2023 to Mar 2026.",
+      "Current role leads with team standards and coaching, then reconciliation, controls and tax-filing checks, then automation.",
+      "Regulatory reporting claimed only as checks and lineage on tax-filing data, not ownership of a filing.",
+      "No direct reports claimed; leadership shown through coaching, delegation, hiring panel, Soap Cycling interns and ReDI teaching.",
+      "Exchange-rate work framed around Vinted Pay's daily reconciliation, without the incident detail.",
+      "Left out the UK VAT finding (open with Tax) and partner source totals, because this repo is public.",
+      "Talks dropped to keep one page; community kept in short form as leadership evidence."
+    ]
+  },
+  "header": {
+    "name": "Jeremy Jerome Chia",
+    "tagline": "Senior Analytics Engineer - Finance and Data",
+    "location": "Berlin, Germany",
+    "contact": {
+      "phone": "+33 6 95 92 48 39",
+      "phoneSEA": "+65 9129 3246",
+      "_phoneNote": "Use phoneSEA for roles in Singapore or Southeast Asia; use phone (EU) for all other roles. Swap the phone field value in the adapted JSON accordingly.",
+      "email": "jeremyjchia@gmail.com",
+      "github": {
+        "label": "github.com/jeremychia",
+        "url": "https://github.com/jeremychia"
+      },
+      "linkedin": {
+        "label": "linkedin.com/in/jjchia",
+        "url": "https://linkedin.com/in/jjchia"
+      }
+    }
+  },
+  "summary": "I'm a Chartered Accountant turned Analytics Engineer, from Singapore and based in Berlin, with finance data work across APAC and Europe. I fix finance data at its source and build the fix into shared checks, so that the next team or report does not rebuild it. I lead with clear priorities and trade-offs, and I coach people until they own the work.",
+  "experience": [
+    {
+      "title": "Senior Analytics Engineer, Group Finance",
+      "company": "Vinted GmbH",
+      "location": "Berlin, Germany",
+      "startDate": "Aug 2026",
+      "endDate": "Present",
+      "bullets": [
+        "Kept Vinted Pay on one exchange-rate source instead of a second pipeline, by leading an outage fix and writing the RFC.",
+        "Cut the worst-case arrival of exchange rates from 04:05 to 01:20 UTC, by moving 79 models in 5 projects to a soft dependency.",
+        "Proposed 16 accounting and VAT rules that accounting, tax, treasury and FP&A adopted.",
+        "Replaced manual interest bookings with accruals that match Treasury to the cent, and restored 1.5m UK card payments to reconciliation.",
+        "Exposed 3 fails and 4 errors that latest-result views hid, by keeping a daily history of 1,500+ finance checks.",
+        "Found 30 tests in 7 projects that had never run, and wrote a linter rule, now enforced in every dbt project, that blocks the cause.",
+        "Tested 22 proposed controls on iSAF tax filing data over 1.15bn invoice lines, and shipped 25 tests with build-blocking checks.",
+        "Coached a new Analytics Engineer through 7 of 8 tickets, and posted 9 review themes that the team made into its review rules."
+      ]
+    },
+    {
+      "title": "Senior Analytics Engineer, Shipping Finance",
+      "company": "Vinted GmbH",
+      "location": "Berlin, Germany / Vilnius, Lithuania",
+      "startDate": "Aug 2023",
+      "endDate": "Mar 2026",
+      "bullets": [
+        "Kept the Finance Data Control team delivering for four months, with no critical deliverable missed, by setting priorities as informal lead.",
+        "Recovered €1.6m in carrier overcharges by building a risk-based control framework that detects billing discrepancies.",
+        "Reduced misstatement risk by 90% on €40m by building data tests, reconciliations and anomaly detection.",
+        "Removed €1.45m of double-counted carrier cost before close, and froze closed months so a data fix cannot rewrite a reported period.",
+        "Proposed the revenue recognition rule that Finance adopted for 2026 shipments, and documented both rules for the audit.",
+        "Designed Vinted's first intern hiring process in analytics engineering, end to end.",
+        "Raised dbt unit test coverage from under 1% to over 50% by generating test data with AI and writing a guide teammates adopted."
+      ]
+    },
+    {
+      "title": "Data Analyst, Finance Lead",
+      "company": "Tourlane GmbH",
+      "location": "Berlin, Germany",
+      "startDate": "Jul 2022",
+      "endDate": "Aug 2023",
+      "bullets": [
+        "Mentored and onboarded three new team members to the data stack.",
+        "Raised pipeline SLA attainment from 88% to 97% by hardening pipelines with the data engineering and business teams.",
+        "Saved 5 person-days a month in the month-end close by moving finance reporting to Looker dashboards.",
+        "Aligned finance data work with company OKRs by owning the finance data products roadmap as the only finance data analyst."
+      ]
+    },
+    {
+      "title": "Senior Finance Transformation Consultant",
+      "company": "LucaNet AG",
+      "location": "Singapore / Paris, France",
+      "startDate": "Mar 2020",
+      "endDate": "Mar 2022",
+      "bullets": [
+        "Led 11 finance transformation projects for listed companies across APAC (SGX, HKEX, KLSE, ASX), from requirements to go-live.",
+        "Cut reporting and planning cycle times by up to 50% by designing consolidation and budgeting solutions in LucaNet and Power BI.",
+        "Reached 4.5 / 5 average client satisfaction by running enablement sessions and writing documentation for clients."
+      ]
+    },
+    {
+      "title": "Finance Analyst",
+      "company": "Keppel Corporation Ltd",
+      "location": "Singapore",
+      "startDate": "Jul 2019",
+      "endDate": "Mar 2020",
+      "bullets": [
+        "Saved 50 person-hours a month by automating 2 manual finance workflows with UiPath and SAP.",
+        "Made service delivery visible for 140 staff across 5 process areas by building KPI dashboards in Power BI and Tableau."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "MSc, Big Data and Business Analytics (Mention Très Bien)",
+      "institution": "École Supérieure de Commerce de Paris (ESCP) Business School",
+      "location": "Paris and Berlin",
+      "startDate": "Sep 2021",
+      "endDate": "Dec 2022",
+      "bullets": []
+    },
+    {
+      "degree": "Bachelor of Accountancy (Highest Distinction)",
+      "institution": "Nanyang Technological University (NTU)",
+      "location": "Singapore",
+      "startDate": "Aug 2016",
+      "endDate": "Jul 2019",
+      "bullets": []
+    }
+  ],
+  "community": [
+    {
+      "title": "Board Member & Director, Finance",
+      "organisation": "Soap Cycling (Singapore) Ltd",
+      "location": "Singapore and Hong Kong",
+      "startDate": "Aug 2018",
+      "endDate": "Present",
+      "bullets": [
+        "Managed 30 interns over 3 years. Oversaw finance and regulatory compliance, the financial statements and the year-end audits."
+      ]
+    },
+    {
+      "title": "Instructor, Python and Data Analytics",
+      "organisation": "ReDI School of Digital Integration",
+      "location": "Berlin, Germany",
+      "startDate": "Mar 2023",
+      "endDate": "Jun 2025",
+      "bullets": [
+        "Reached 80% class progression against a 50% school average by teaching Python and data analytics to 60+ students."
+      ]
+    }
+  ],
+  "talks": [],
+  "publications": [],
+  "skills": {
+    "technical": [
+      {
+        "category": "Data Engineering",
+        "items": [
+          "SQL",
+          "dbt",
+          "Google BigQuery",
+          "Python",
+          "Snowflake",
+          "Apache Airflow",
+          "R",
+          "Scala"
+        ]
+      },
+      {
+        "category": "Data Quality and DevOps",
+        "items": [
+          "dbt tests",
+          "Continuous deployment",
+          "GitHub Actions",
+          "Elementary",
+          "Git"
+        ]
+      },
+      {
+        "category": "Analytics and Visualisation",
+        "items": [
+          "Looker",
+          "Looker Studio",
+          "Tableau",
+          "Microsoft Power BI"
+        ]
+      },
+      {
+        "category": "Finance and Automation Tools",
+        "items": [
+          "LucaNet",
+          "UiPath",
+          "SAP"
+        ]
+      },
+      {
+        "category": "AI-Assisted Development",
+        "items": [
+          "Claude",
+          "Cursor",
+          "GitHub Copilot"
+        ]
+      }
+    ],
+    "certifications": [
+      "Chartered Global Management Accountant (CGMA)",
+      "Microsoft Certified: Data Analyst Associate",
+      "LucaNet Certified Professional - Financial Performance Management"
+    ],
+    "languages": [
+      {
+        "language": "English",
+        "level": "Native / C2"
+      },
+      {
+        "language": "Mandarin",
+        "level": "B2"
+      },
+      {
+        "language": "Cantonese",
+        "level": "B2"
+      },
+      {
+        "language": "German",
+        "level": "A2"
+      },
+      {
+        "language": "French",
+        "level": "A1"
+      }
+    ]
+  },
+  "pillHighlights": [
+    "Vinted Pay",
+    "reconciliation",
+    "tax filing",
+    "audit",
+    "controls",
+    "automating",
+    "roadmap",
+    "Mentored",
+    "coaching",
+    "trade-offs",
+    "dbt",
+    "SQL"
+  ]
+}
