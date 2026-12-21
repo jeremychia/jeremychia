@@ -25,6 +25,7 @@ claude/
     design-critique/     usability, hierarchy, consistency and default-design-tell feedback on a page
     html-slide-deck/     single-file html decks: 16:9 stage, palette, svg diagrams, step-through animation
     netsuite-posting-job/ post to netsuite exactly once: ids, validation, periods, retries, trail
+    dbt-alert-diagnosis/ one agent per failing test: rows, lineage, owners from past threads, drafts
 ```
 
 ## Install
