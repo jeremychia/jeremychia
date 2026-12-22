@@ -67,7 +67,7 @@
       "bullets": [
         "Kept Vinted Pay on one exchange-rate source instead of a second pipeline, by leading an outage fix and writing the RFC.",
         "Cut the worst-case arrival of exchange rates from 04:05 to 01:20 UTC, by moving 79 models in 5 projects to a soft dependency.",
-        "Proposed 16 accounting and VAT rules that accounting, tax, treasury and FP&A adopted.",
+        "Proposed 19 accounting and VAT rules that accounting, tax, treasury, FP&A and finance control adopted.",
         "Replaced manual interest bookings with accruals that match Treasury to the cent, and reconciled 1.5m UK card payments and refunds.",
         "Exposed 3 fails and 4 errors that latest-result views hid, by keeping a daily history of 1,500+ finance checks.",
         "Found 30 tests in 7 projects that had never run, and wrote a linter rule, now enforced in every dbt project, that blocks the cause.",
