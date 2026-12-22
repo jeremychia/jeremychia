@@ -38,7 +38,7 @@
     ]
   },
   "header": {
-    "name": "Jeremy Jerome Chia",
+    "name": "Jeremy Chia",
     "tagline": "Senior Analytics Engineer - Finance and Data",
     "location": "Berlin, Germany",
     "contact": {
@@ -65,14 +65,14 @@
       "startDate": "Aug 2026",
       "endDate": "Present",
       "bullets": [
-        "Kept Vinted Pay on one exchange-rate source instead of a second pipeline, by leading an outage fix and writing the RFC.",
-        "Cut the worst-case arrival of exchange rates from 04:05 to 01:20 UTC, by moving 79 models in 5 projects to a soft dependency.",
-        "Proposed 19 accounting and VAT rules that accounting, tax, treasury, FP&A and finance control adopted.",
-        "Replaced manual interest bookings with accruals that match Treasury to the cent, and reconciled 1.5m UK card payments and refunds.",
-        "Exposed 3 fails and 4 errors that latest-result views hid, by keeping a daily history of 1,500+ finance checks.",
-        "Found 30 tests in 7 projects that had never run, and wrote a linter rule, now enforced in every dbt project, that blocks the cause.",
-        "Tested 22 proposed controls on iSAF tax filing data over 1.15bn invoice lines, and shipped 25 tests with build-blocking checks.",
-        "Coached a new Analytics Engineer through 7 of 8 tickets, and posted 9 review themes that the team made into its review rules."
+        "Shaped the architecture for one shared exchange-rate source at the company's e-money institution, by writing the design RFC.",
+        "Made exchange rates more reliable for 4 teams, moving worst-case delivery from 04:05 to 01:20 UTC by removing a fragile dependency.",
+        "Partnered with accounting, tax, treasury, FP&A and finance control on 19 accounting and tax rules I proposed, 17 adopted unchanged.",
+        "Automated interest accruals that match Treasury to the cent, and brought 1.5m missing card payments and refunds into reconciliation.",
+        "Made finance controls traceable over time with a daily history of 1,500+ checks, which surfaced 7 failures that latest-result views hid.",
+        "Raised testing standards across all of the company's dbt projects with a linter rule, after finding 30 data tests that had never run.",
+        "Strengthened a national VAT filing by testing 22 proposed controls over 1.15bn invoice lines and shipping 25 build-blocking tests.",
+        "Grew team capability by coaching a new Analytics Engineer to deliver 7 of 8 tickets, and posting 9 themes that became review rules."
       ]
     },
     {
@@ -87,7 +87,7 @@
         "Reduced misstatement risk by 90% on €40m by building data tests, reconciliations and anomaly detection.",
         "Removed €1.45m of double-counted carrier cost before close, and froze closed months so a data fix cannot rewrite a reported period.",
         "Proposed the revenue recognition rule that Finance adopted for 2026 shipments, and documented both rules for the audit.",
-        "Designed Vinted's first intern hiring process in analytics engineering, end to end.",
+        "Designed the company's first analytics engineering intern hiring process, end to end.",
         "Raised dbt unit test coverage from under 1% to over 50% by generating test data with AI and writing a guide teammates adopted."
       ]
     },
