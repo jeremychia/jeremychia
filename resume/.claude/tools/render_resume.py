@@ -315,6 +315,13 @@ def find_chrome() -> str | None:
         )
         if result.returncode == 0 and result.stdout.strip():
             return result.stdout.strip()
+    playwright_shells = sorted(
+        (Path.home() / "Library/Caches/ms-playwright").glob(
+            "chromium_headless_shell-*/chrome-headless-shell-*/chrome-headless-shell"
+        )
+    )
+    if playwright_shells:
+        return str(playwright_shells[-1])
     return None
 
 
