@@ -526,3 +526,12 @@ When rewriting orphan bullets across multiple iterations, it's easy to end up wi
 - Pasted Google XYZ guidance (Laszlo Bock, 2014): "Accomplished X as measured by Y by doing Z", with a baseline. Use it as a tool, not a template. It pulls against the preference for rounded figures, so round the Y.
 - A bullet that wraps by one or two words costs a page. After every wording change, run the renderer and read the PDF page count and text (`pdfinfo`, `pdftotext -layout`) instead of trusting the checker.
 - The summary keeps the international dimension and the autonomy line, and does not repeat a bullet result.
+
+### People-manager roles and PDF rendering (from 2026-12-18 session, Vinted DSA manager)
+
+- For a manager role, keep one people bullet framed as capability ("Grew team capability by coaching…"), after the system-level wins. Never lead with small delegation counts (tickets handed over, PRs reviewed). Keep community roles that show managing people (Soap Cycling interns, ReDI teaching) and drop talks and publications to make room.
+- Open each bullet with a positive, abstract outcome an outside reader understands: "Shaped the architecture…", "Partnered with accounting, tax, treasury…", "Made finance controls traceable…". Replace internal names (Vinted Pay → "the company's e-money institution", iSAF → "a national VAT filing"). Put the number and the method after the outcome.
+- Name the kind of skill each bullet proves: an exchange-rate design is an architecture decision; rules adopted by finance functions are business partnering.
+- Never overstate. Check every verb against the brag notes: "proposed" or "shaped" where others decided, "posted themes that became rules" where a teammate wrote the rules. Credit the cause that the evidence shows, not a nearby fact.
+- Never claim direct reports or ownership of a regulatory filing. Claim checks and lineage on filing data only.
+- Chrome may be missing. The renderer now falls back to Playwright's cached `chrome-headless-shell`. `pdfinfo` and `pypdf` may be missing too: read the PDF with the Read tool to check the page count and line wraps.
