@@ -17,6 +17,10 @@ Read the project's alert reference before step 1. It is a memory note whose name
 - [ ] Read the case log once.
 - [ ] Note the days with no human reply. Rows that entered and left a test's window on those days were never sent to anyone.
 - [ ] Group tests whose description says they fail on the same rows. Treat each group as one issue.
+- [ ] Check each earlier follow-up thread for replies before drafting. An owner may have answered, or moved the question to another thread. Read that thread too.
+- [ ] For a test that is new today, find the PR that added it. A test merged the night before warns on its first run, and its PR usually says why.
+- [ ] Match an alert task to its test through the test-results table. A test with `test_depends_on` runs in that model's task, not the declaring model's.
+- [ ] Check a test whose count is unchanged yourself: compare its stored failures with yesterday's keys. Spawn an agent only for a test whose rows changed or are new.
 
 ## 2. Log in to the warehouse once, before spawning agents
 
@@ -43,6 +47,9 @@ Spawn all agents in one message, so they run in parallel. Give each the brief be
 - Inform the people and threads the agent found in earlier alert threads (brief step 7). If it found none, ask the user who to tell.
 - Reply in an existing thread with another team rather than starting a new one. Send only the keys that are new since the last message.
 - Before asking a vendor a question, check the test's provenance and the earlier thread. Do not ask what they already answered.
+- Read the vendor's stated process in the thread, such as a retry window. Do not ask about rows still inside it. Note the date the window ends and send the rows still open then.
+- When the vendor's window is longer than the test's, rows leave the test before they are due. Keep their keys, so they are not lost from the alert.
+- Draft only for the team that must act. Leave out a consumer who is already waiting on the answer, unless the user asks.
 - If stakeholders confirm a case is fine, propose a rule-based change to the test. Raise `warn_if` only for a case in the case log, with a one-line comment naming the case.
 
 ## 5. Draft the messages
@@ -50,6 +57,8 @@ Spawn all agents in one message, so they run in parallel. Give each the brief be
 Apply every writing rule from memory. Name the consequence, not only the count.
 
 **Follow-up message, one per team.** Name the channel or thread above the draft. Lead with the question, then the rows (count, amount, one or two keys), then what happens if nothing changes, then what you need and by when.
+
+**Every draft carries links.** Link the alert thread, the PR, the ticket or the earlier thread behind each claim. Fill in real URLs before showing the draft, never `<link>` placeholders. For a follow-up not sent yet, link the thread it will go in.
 
 **Thread update, one reply for the alert thread.** Keep it to two lines per test at most:
 
