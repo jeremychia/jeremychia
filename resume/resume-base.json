@@ -1,10 +1,10 @@
 {
   "meta": {
     "version": "base",
-    "lastUpdated": "2026-12-02"
+    "lastUpdated": "2026-12-22"
   },
   "header": {
-    "name": "Jeremy Jerome Chia",
+    "name": "Jeremy Chia",
     "tagline": "Senior Analytics Engineer - Finance and Data",
     "location": "Berlin, Germany",
     "contact": {
@@ -16,7 +16,7 @@
       "linkedin": { "label": "linkedin.com/in/jjchia", "url": "https://linkedin.com/in/jjchia" }
     }
   },
-  "summary": "I'm an accountant turned analytics engineer, from Singapore and based in Berlin, with finance data work across APAC and Europe. I build finance data products that people can trust and explore for themselves, and I do my best work with clear goals and the autonomy to decide how.",
+  "summary": "I'm a Chartered Accountant turned Analytics Engineer, from Singapore and based in Berlin, with finance data work across APAC and Europe. I build finance data products that people can trust and explore for themselves, and I do my best work with clear goals and the autonomy to decide how.",
   "experience": [
     {
       "title": "Senior Analytics Engineer, Finance",
@@ -25,20 +25,20 @@
       "startDate": "Aug 2023",
       "endDate": "Present",
       "bullets": [
-        "Owned end-to-end finance-ready shipping cost and revenue models in dbt, BigQuery, and Looker — used as the single source of truth by Finance Ops and Group Reporting throughout month-end close.",
-        "Designed and implemented layered data quality controls — dbt tests, reconciliations, anomaly detection — reducing misstatement risk by 90% on €40m of exposure and giving Finance a reliable data foundation.",
-        "Embedded a risk-based control framework into core datasets, detecting carrier billing discrepancies and recovering €1.6m in overcharges.",
-        "Removed €1.45m of double-counted carrier cost before month-end close, and froze closed months so a data fix can never rewrite a reported period.",
-        "Proposed 16 accounting and VAT rules that accounting, tax, treasury and FP&A adopted. Brought 1.5m missing UK card payments into reconciliation, matching the £40.95m source total.",
-        "Fixed a defect in the core billing service that misfiled ~44k invoice lines a month, correcting the error at its source instead of patching it downstream.",
-        "Built and extended monitoring and observability including a full redesign of invoice completeness alerting, delivering faster and more actionable signals for Finance and cutting time-to-detect data issues.",
-        "Built partition-limit monitoring across 337 tables that sends alerts for 121 at-risk models to each owning team. Wrote a linter rule, now enforced in every dbt project, that found 30 data tests in 7 projects that had never run.",
-        "Optimised BigQuery workloads and storage patterns, cutting pipeline runtimes by 75% and reducing query volume by 1.5TB/day through incremental model redesign, cutting compute costs by 15% while maintaining SLAs.",
-        "Rewrote a fees model that ran out of memory, cutting it from 156 to 17.2 slot-hours a day. Led an exchange-rate incident and wrote the RFC that gives regulated consumers one source of truth for rates.",
-        "Automated 5 month-end close exports and 3 manual checks, and turned on continuous deployment for the finance dbt project.",
-        "Raised dbt unit test coverage from <1% to 50%+ in the vgo_finance domain in four weeks using agentic AI for test data generation; authored a reusable testing guide independently adopted by teammates.",
-        "Partnered with Finance to translate plain-language requirements and definitions into documented metrics and data models, enabling self-serve analysis and smoother change management when logic evolves.",
-        "Designed and facilitated the first cross-functional workshop between VGo DSA, VGo Finance Operations, and Group Finance, producing shared alignment on priorities and earning praise from all participants."
+        "Shaped the architecture for one shared exchange-rate source at the company's e-money institution, by writing the design RFC.",
+        "Made exchange rates more reliable for 4 teams, moving worst-case delivery from 04:05 to 01:20 UTC by removing a fragile dependency.",
+        "Partnered with accounting, tax, treasury, FP&A and finance control on 19 accounting and tax rules I proposed, 17 adopted unchanged.",
+        "Automated interest accruals that match Treasury to the cent, and brought 1.5m missing card payments and refunds into reconciliation.",
+        "Recovered €1.6m in carrier overcharges by building a risk-based control framework that detects billing discrepancies.",
+        "Reduced misstatement risk by 90% on €40m by building data tests, reconciliations and anomaly detection.",
+        "Removed €1.45m of double-counted carrier cost before close, and froze closed months so a data fix cannot rewrite a reported period.",
+        "Made finance controls traceable over time with a daily history of 1,500+ checks, which surfaced 7 failures that latest-result views hid.",
+        "Raised testing standards across all of the company's dbt projects with a linter rule, after finding 30 data tests that had never run.",
+        "Strengthened a national VAT filing by testing 22 proposed controls over 1.15bn invoice lines and shipping 25 build-blocking tests.",
+        "Cut pipeline runtimes by 75% and query volume by 1.5TB a day by redesigning incremental models, which cut compute costs by 15%.",
+        "Grew team capability by coaching a new Analytics Engineer to deliver 7 of 8 tickets, and posting 9 themes that became review rules.",
+        "Kept the Finance Data Control team delivering for four months, with no critical deliverable missed, by setting priorities as informal lead.",
+        "Raised dbt unit test coverage from under 1% to over 50% by generating test data with AI and writing a guide teammates adopted."
       ]
     },
     {
