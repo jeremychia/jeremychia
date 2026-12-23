@@ -12,6 +12,7 @@ Read the project's alert reference before step 1. It is a memory note whose name
 ## 1. Find the alert and the failing tests
 
 - [ ] Read the alert the user links, or else the latest one in the reference's channel. Search with `include_bots: true` and `sort: timestamp`.
+- [ ] Read the alerts posted after it in the same channel that day, such as a failed deploy or a model error. Read each one's thread first: an owner who has replied with a fix PR needs no diagnosis, only a line saying what happens if the fix is not deployed before the next run.
 - [ ] Read its thread. The alert lists tasks, which are models, not tests. Take the failing tests from the test-results table in the reference once the warehouse login works (step 2). Use a triage bot's list only as a fallback, because it is often cut off.
 - [ ] Read the last two or three alert threads for the same tests. Note what people found, who they asked and what they promised. A test with a human reply that names a tracker and a stop condition is **known**.
 - [ ] Read the case log once.
@@ -33,18 +34,20 @@ Spawn all agents in one message, so they run in parallel. Give each the brief be
 
 > Diagnose the failing test `<test>` on `<model>` from the `<date>` run. The triage bot reports `<count and summary>`. Earlier threads say: `<what is known, with links>`. Query with `<script> < query.sql`.
 >
-> 1. **Source.** Read the test from the default branch on the remote, never the local checkout. Read its yml declaration and any SQL file. Note the `where`, `severity`, `warn_if` and `meta`. Read every `meta.provenance` link (`was_informed_by` threads, `was_attributed_to` teams), because they record what other teams already agreed. List the open PRs that touch the model or the test, because new context often sits in an unmerged PR.
+> 1. **Source.** Read the test from the default branch on the remote, never the local checkout. Read its yml declaration and any SQL file. Note the `where`, `severity`, `warn_if` and `meta`. Read the model's `meta` as well as the test's.
+>    - **`meta.dashboard`.** Open it. It often lists rows the test leaves out, such as older rows or the last days, so compare its count with the test's.
+>    - **`meta.provenance`.** Read every link. `was_informed_by` threads record what other teams already agreed, `was_attributed_to` names each team and its channel, and `was_generated_by` names the ticket. The user adds entries here, so treat each one as current. List the open PRs that touch the model or the test, because new context often sits in an unmerged PR.
 > 2. **Description.** Quote it. It is the first authority on what to do. If it lacks the impact, the context, or who to contact, say which parts are missing.
 > 3. **Rows.** Say what one failure counts: a line, a pair or a combination. Read the stored failures. An aggregate test returns one count row. In that case run the test's `where` against the model and break the rows down by the columns that explain them. Never materialise a view.
 > 4. **Lineage.** Walk the failing rows down the refs and sources to the first table where the value is already wrong: a seed, a sheet, a vendor file, another team's table, or our own sql. Show one example key at each step. Check merges on that path in the last 7 days. Search Slack for incidents and releases on the source system in the same days.
 > 5. **Never assume.** Separate what the query showed from what you infer. If the cause depends on a business decision or on another team's intent, write it as a question and name who can answer it.
 > 6. **Next days.** Say which rows will warn in the next few runs, so the thread can say so before they do.
-> 7. **Owners.** Find who was informed about this test in earlier alert threads: the people tagged, the threads and channels linked, the tickets. Use the same people and the same thread. If no earlier thread covers it, use the description's `Who acts`, then the provenance's `was_attributed_to`. If none of them names anyone, say so.
-> 8. **Return:** known or new, the cause in one plain sentence, the evidence (rows, amount, one example key, the query in a code block), the source that is wrong, who to inform and the thread where they were informed before, when the warning stops, open questions, the missing parts of the description, and the provenance to add (step 6).
+> 7. **Owners.** Take the threads in `meta.provenance.was_informed_by` and the people informed in earlier alert threads: the people tagged, the threads and channels linked, the tickets. Use the same people and the same thread. If neither covers it, use the description's `Who acts`, then the channel of the team in `was_attributed_to`. If none of them names anyone, say so.
+> 8. **Return:** known or new, the cause in one plain sentence, the evidence (rows, amount, one example key, the query in a code block), the source that is wrong, who to inform and the thread where they were informed before, when the warning stops, open questions, the missing parts of the description, the dashboard link or the lack of one, and the provenance to add (step 6).
 
 ## 4. Decide the follow-up for each issue
 
-- Inform the people and threads the agent found in earlier alert threads (brief step 7). If it found none, ask the user who to tell.
+- Inform the people and threads the agent found in the provenance and earlier alert threads (brief step 7). If it found none, ask the user who to tell.
 - Reply in an existing thread with another team rather than starting a new one. Send only the keys that are new since the last message.
 - Before asking a vendor a question, check the test's provenance and the earlier thread. Do not ask what they already answered.
 - Read the vendor's stated process in the thread, such as a retry window. Do not ask about rows still inside it. Note the date the window ends and send the rows still open then.
@@ -63,7 +66,7 @@ Apply every writing rule from memory. Name the consequence, not only the count.
 **Thread update, one reply for the alert thread.** Keep it to two lines per test at most:
 
 ```
-`<test name>`: <known|new>. <cause in one sentence>. <link to the follow-up>. <when it stops>.
+`<test name>`: <known|new>. <cause in one sentence>. <link to the follow-up>. <when it stops>. <dashboard link, if meta.dashboard has one>.
 ```
 
 - Leave out what the triage bot already said, and leave out the method.
@@ -74,7 +77,8 @@ Show every draft in chat first. Create Slack drafts only once the user approves 
 ## 6. Record what is left
 
 - [ ] Add each test whose description lacks impact, context or who to contact to the project's description backlog memory. Give the test, the model, the missing parts, and draft wording.
-- [ ] Add the provenance to the same backlog entry, as `meta.provenance` in PROV-O style: `was_informed_by` for each thread where a rule or a fact was agreed (`description`, `url`, `at_time`), and `was_attributed_to` for each team that supplies or decides it (`agent`, `role`, `channel`). Name teams, never people, and give each team's own channel. Leave out the upstream sources. Check the open PRs first, so a link already proposed there is not added twice.
+- [ ] Write the provenance to add as a `meta` yml block the user can paste into the test, and put it in the same backlog entry. Use PROV-O style: `was_informed_by` for each thread where a rule or a fact was agreed (`description`, `url`, `at_time`), and `was_attributed_to` for each team that supplies or decides it (`agent`, `role`, `channel`). Name teams, never people, and give each team's own channel. Leave out the upstream sources. Check the open PRs first, so a link already proposed there is not added twice.
+- [ ] Propose a `meta.dashboard` for a failing test that has none, when a dashboard already lists its rows. Name the dashboard and the test.
 - [ ] Propose new case-log rows and changed stop conditions to the user. Do not write the case log yourself if another process owns it.
 
 ## Worked case
