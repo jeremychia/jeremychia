@@ -12,26 +12,39 @@ is deliberately not here.
 
 ```
 claude/
-  CLAUDE.md              always-loaded instructions — the short version of everything
+  CLAUDE.md              always-loaded instructions, which import memory/MEMORY.md
   memory/
     MEMORY.md            the index Claude loads each session, one line per memory
     *.md                 one preference per file
   skills/
-    pr-description/      write a PR body against the repo's live template
-    memory-keeping/      how to add to and maintain this system
-    data-test-review/    write and review dbt tests: placement, keys, windows, limits
-    dbt-pr-review/       the questions dataverse reviewers ask most on dbt PRs
-    a11y-audit/          WCAG 2.1 AA audit of an HTML page, with computed contrast
-    design-critique/     usability, hierarchy, consistency and default-design-tell feedback on a page
-    html-slide-deck/     single-file html decks: 16:9 stage, palette, svg diagrams, step-through animation
-    netsuite-posting-job/ post to netsuite exactly once: ids, validation, periods, retries, trail
-    dbt-alert-diagnosis/ one agent per failing test: rows, lineage, owners from past threads, drafts
+    writing
+      pr-description/       write a PR body against the repo's live template
+      rfc-writing/          draft, shorten or update an RFC or design doc
+      html-slide-deck/      single-file html decks: 16:9 stage, palette, svg diagrams, step-through animation
+    dbt and data
+      dbt-pr-review/        the questions dataverse reviewers ask most on dbt PRs
+      data-test-review/     write and review dbt tests: placement, keys, windows, limits
+      dbt-alert-diagnosis/  one agent per failing test: rows, lineage, owners from past threads, drafts
+      looker-dashboards/    plan, build or review a LookML dashboard tile by tile
+      netsuite-posting-job/ post to netsuite exactly once: ids, validation, periods, retries, trail
+      python-review/        python whose dependencies and keep-or-skip reasons are visible
+    design
+      a11y-audit/           WCAG 2.1 AA audit of an HTML page, with computed contrast
+      design-critique/      usability, hierarchy, consistency and default-design-tell feedback on a page
+    career
+      brag-list/            achievements for a 1:1 or brag doc, mapped to the framework
+      feedback-asks/        pick feedback givers and write their questions
+      b-corp-jobs/          refresh and read the B Corp job scan
+      adapt-resume/ render-resume/ review-applications/ prep-recruiter-call/ prep-hiring-manager/
+                            links to resume/.claude/skills, so they load from any folder
+    system
+      memory-keeping/       how to add to and maintain this system
 ```
 
 ## Install
 
 ```bash
-make install-claude      # symlinks claude/CLAUDE.md and claude/skills into ~/.claude
+make install-claude      # symlinks claude/CLAUDE.md, claude/memory and claude/skills into ~/.claude
 ```
 
 That makes the preferences global, so they apply in every repo rather than only where

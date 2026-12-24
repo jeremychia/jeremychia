@@ -6,7 +6,7 @@ REPO_ROOT   := $(shell pwd)
 help:
 	@echo "Available commands:"
 	@echo "  make commit-applications   - Commit new application folders individually"
-	@echo "  make install-claude        - Symlink claude/ preferences and skills into $(CLAUDE_HOME)"
+	@echo "  make install-claude        - Symlink claude/ preferences, memory and skills into $(CLAUDE_HOME)"
 	@echo "  make uninstall-claude      - Remove those symlinks"
 
 commit-applications:
@@ -32,6 +32,11 @@ install-claude:
 		mv "$(CLAUDE_HOME)/CLAUDE.md" "$(CLAUDE_HOME)/CLAUDE.md.bak"; \
 	fi
 	@ln -sfn "$(REPO_ROOT)/claude/CLAUDE.md" "$(CLAUDE_HOME)/CLAUDE.md"
+	@if [ -e "$(CLAUDE_HOME)/memory" ] && [ ! -L "$(CLAUDE_HOME)/memory" ]; then \
+		echo "$(CLAUDE_HOME)/memory exists and is a real directory - leaving it"; \
+	else \
+		ln -sfn "$(REPO_ROOT)/claude/memory" "$(CLAUDE_HOME)/memory"; \
+	fi
 	@if [ -e "$(CLAUDE_HOME)/skills" ] && [ ! -L "$(CLAUDE_HOME)/skills" ]; then \
 		echo "$(CLAUDE_HOME)/skills exists and is a real directory - linking skills individually"; \
 		for d in claude/skills/*/; do \
@@ -42,11 +47,12 @@ install-claude:
 	fi
 	@echo "✓ Linked into $(CLAUDE_HOME):"
 	@echo "    CLAUDE.md  -> claude/CLAUDE.md"
+	@echo "    memory/    -> claude/memory/"
 	@echo "    skills/    -> claude/skills/"
 	@echo "  Preferences now apply in every repo. Per-project memory is untouched."
 
 uninstall-claude:
-	@for p in "$(CLAUDE_HOME)/CLAUDE.md" "$(CLAUDE_HOME)/skills"; do \
+	@for p in "$(CLAUDE_HOME)/CLAUDE.md" "$(CLAUDE_HOME)/memory" "$(CLAUDE_HOME)/skills"; do \
 		if [ -L "$$p" ]; then rm "$$p"; echo "removed $$p"; fi; \
 	done
 	@for d in claude/skills/*/; do \

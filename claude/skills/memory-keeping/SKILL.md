@@ -76,6 +76,10 @@ metadata:
 The hook is what makes it get loaded, so write it as the situation it applies to, not as a
 summary of the file.
 
+- **Finish every hook.** `CLAUDE.md` imports this index each session, so a hook cut off with "…" never matches a task.
+- **Never leave a file out of the index.** An unindexed file is never read.
+- **Promote, don't copy.** A general rule found in a project's memory moves here, and the project copy is deleted in the same pass.
+
 ## 5. If a rule changes how Claude behaves by default
 
 Also add or amend the corresponding line in `claude/CLAUDE.md`. That file is the
