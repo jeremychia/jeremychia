@@ -30,3 +30,5 @@ claim is what exposes the ones that turn out to be wrong.
 where it came from. Where a claim rests on a search, name the search — the terms, the window, the
 scope — and say what the search could not cover. See [[verify-before-asserting]] for checking the
 claim itself; this rule is about letting someone else check it.
+
+**Link every reference, every time.** Never write "(same page)", "the same contract", "see above" or "as linked earlier": a reader skimming one bullet, or landing on it from a link, has nothing earlier to resolve. Link by default, not on request. Before publishing, scan the text outside links for every pull request, ticket, standard, page, model, test and dashboard it names, and link each one, with code pinned to a commit and line. A regex over the text with links stripped finds the misses in one pass.

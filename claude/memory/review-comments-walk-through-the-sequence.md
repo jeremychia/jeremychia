@@ -10,6 +10,7 @@ metadata:
 I posted four review comments that were correct but dense. Jeremy said he did not understand them. The rewrite he approved did this:
 
 - **Open with the question, in words the author would use.** "can a retry make the job say an entry failed when the vendor actually booked it?", not "can a retried post report a booked entry as rejected?".
+- **Put the question mark in the first sentence.** The scenario, the numbers and the suggested fix come after it, and the query goes in a collapsed `<details>` block. A question buried at the end makes the comment read as long and hard to follow.
 - **Number the steps of the failure.** One action per step, in the order it happens: the post gets a server error, the lookup finds nothing yet, the second post gets "already exists", the code counts that as a rejection. The reader follows the sequence rather than rebuilding it from line numbers.
 - **Say who gets hurt, in a separate short paragraph.** "Someone reading that message could book it again by hand, and the month would hold it twice."
 - **End with the fix, or point to the comment that holds it.** Each comment still explains its own point. It never consists only of "same case as above".

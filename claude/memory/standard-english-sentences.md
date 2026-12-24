@@ -35,6 +35,17 @@ metadata:
 | "half rows" | "incomplete rows" |
 | intensifiers: genuinely, simply, just | nothing — delete them |
 
+**Explain a mechanism once instead of standing a word in for it.** "held by its expiry" drew "what does 'held' mean here?" Write "its expiry keeps it under the limit" and say once what the expiry does. A column named with such a word keeps its spelling but gets the plain gloss.
+
+**PR and reply properties I have accepted:**
+
+- **descriptive link text:** "[slack thread](…)", never "[slack](…)".
+- **"out of" for a ratio:** "71 out of 3,030 invoices".
+- **testing notes as bullets**, starting with what was done ("ran …"), and naming any failure that already exists on the base branch ("note: … already fails on main").
+- **a bold call to action for the reviewer as the last testing bullet:** "**needs verification against the live system:** please check that …".
+- **plain contrasts:** "treated as 'unable to read', not as 'no currencies'".
+- **a reply to a review finding:** "Fixed in commit <sha>." on its own line, one paragraph on the new behaviour, one on its assumption and consequence, then a test-coverage bullet per reported case, then known limitations. When I paste a capitalised reply and ask for its style, post it capitalised; PR descriptions stay lowercase regardless.
+
 **Keep my own rules when a rewrite comes from another tool.** The pasted targets come back title-cased, longer, with the template's checklist reworded and units added. Take the sentence construction only. Keep lowercase (asked for explicitly: "just keep it in lowercase as well"), keep the template's checklist and note text verbatim, and re-check every figure. One target added a currency symbol to a three-way split whose parts summed to more than the total it was meant to reconcile, so the unit was a guess.
 
 **Why:** compressed sentences read as a style tic, and the reader has to decode them. A document that passes the length and vocabulary checks can still fail this one.

@@ -21,6 +21,8 @@ rejected:
   labels already in the table exactly, so the comparison is trustworthy."
 - **jargon where an ordinary word exists.** predicate → condition. bucket → those rows.
   un-classifies → they end up with no label at all. "null status" → nothing at all.
+  "old ∪ new" → "keeps everything that works today and adds your fix."
+- **engineering slang for a kind of change.** "plumbing" drew "why plumbing". Say what the change does: "the change that gives each model the project's manifest".
 - **stating the effect without the consequence.** "~400k rows sit inside the warn window" →
   "…so that test will start warning on a lot of rows."
 

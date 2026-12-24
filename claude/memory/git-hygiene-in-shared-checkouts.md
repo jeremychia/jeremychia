@@ -16,6 +16,8 @@ session's unrelated work.
 branch where my IDE is pointed. Don't reach for one by default; use it only when I ask, or
 when another session is visibly mid-commit in the shared tree.
 
+**Use a worktree when the checkout is already on another session's branch.** If `HEAD` moves between two consecutive commands, checking out your own branch would pull the tree out from under a live session. Say why in the reply, since it breaks the default. Read-only `git` and `gh` calls in the shared tree are still fine. A fresh worktree has no installed packages; install them there rather than symlinking the main checkout's copy, which fails when the branches pin different versions. Commit, push and open the PR from the worktree with `git -C <path>`, then `git worktree remove <path>`.
+
 **How to apply:**
 
 - **Re-check `git branch --show-current` immediately before every commit.** Don't trust the

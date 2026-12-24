@@ -32,6 +32,8 @@ content. Sentence case here, matching the other descriptions in a schema file; t
 lowercase rule in [[writing-concise-and-lowercase]] covers code comments and PR prose, not
 these.
 
+**Keep measurements out of test descriptions.** A description holds the rule, why a breach matters, the usual cause and who acts. Every figure that proved or set the threshold goes in the PR's validation table, keyed by check name. Before pushing, grep the added yml for `held on`, `since`, month names, years, `\d+(m|bn)`, 'roughly' and PR numbers.
+
 **Why:** the fixtures are the ground truth for what the test holds. The description's only
 job is the intent, which is what a reviewer needs in order to spot a missing case.
 

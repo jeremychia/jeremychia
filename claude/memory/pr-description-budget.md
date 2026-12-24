@@ -15,9 +15,7 @@ are fit to post.
 **Write short first.** Do not draft the full version and trim. Drafting long then cutting
 produces a compressed essay; drafting short produces the right thing.
 
-**Budget, countable before posting.** `sed '/^#* *Checklist/,$d' body.md | wc -w` ≤ **200**,
-aiming ~150. No section over 5 lines. Summary ≤ 3 sentences. One table at most, and only
-where it replaces more prose than it costs. One `<details>` block at most.
+**Budget, countable before posting.** `sed '/^#* *Checklist/,$d' body.md | sed '/<details>/,/<\/details>/d' | wc -w` ≤ **200**, aiming ~150. No section over 5 lines. Summary ≤ 3 sentences. One table at most, and only where it replaces more prose than it costs. One `<details>` per validation query, and nothing else collapsed. The count skips `<details>`, so a collapsed query never buys back prose.
 
 **Delete by category, not by sentence.** These all went in one 948-word body, ~6x over:
 
@@ -35,6 +33,20 @@ where it replaces more prose than it costs. One `<details>` block at most.
 - **validation method.** "deep diff of every node, source, exposure and macro", node-count
   inventories → the one number that means something: "930 test nodes resolve identically;
   manifests differ only in post-hook timestamps."
+
+**Bullets are the first draft in every repo, template or none.** A ~150-word body of four prose paragraphs was still rejected as "too wordy, just bullet points please". One fact per bullet, no connecting sentences, no prose block over 4 sentences. "none." is a whole section.
+
+**Collapse each validation query, don't narrate it.** Under the short validation bullets, put one `<details>` per check, with a `<summary>` saying what the check proves, the sql and its output. A reviewer can re-run a query but not a paragraph. Show an old-versus-new comparison as a small table.
+
+**On a big change, structure beats the word count.** ~500 words of structured prose was accepted where ~180 words of paragraphs was rejected. When the change has distinct parts:
+
+- **a sub-heading per part** inside the summary, and `---` between top-level sections.
+- **a table for any grouping**, the group bolded in the first column and its members stacked with `<br>`. One row per group. When the PR lists many similar things, add a category column.
+- **a mermaid lineage graph colour-coded by group** when the change spans a chain of models, with a one-line legend under it. Use `classDef` with explicit `fill`, `stroke` and `color`. Use no edge labels, put `<br>` in long names, and order declarations so no lines cross.
+- **one small diagram per alternative** (5–7 nodes) when comparing options, with a red class where each option's cost sits. End the options with what was prioritised, why the winner won, its main cost and when to switch.
+- **table rows under ~70 characters**, because the description column is about 900 px wide. Put options as rows with three or four one-word columns.
+- **a "how to review" box at the top** as `> [!TIP]`, with numbered steps: what to read first, where the logic sits, what to skim. GitHub renders only NOTE, TIP, IMPORTANT, WARNING and CAUTION.
+- **collapse the evidence, expand the change.** Where the config blocks or the shared macro are the review surface, show them inline with one line above each.
 
 **Editing an existing draft is not a rewrite.** When asked to improve a PR body or make it
 "more readable", keep every piece of content already in it: all the examples, the ops
