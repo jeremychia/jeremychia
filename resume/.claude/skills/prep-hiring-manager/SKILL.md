@@ -1,9 +1,11 @@
 ---
 name: prep-hiring-manager
-description: Generates a tailored hiring manager interview prep document for a specific application. Researches the hiring manager's LinkedIn profile, career background, and motivations to surface what they need from this hire, likely probes, STAR stories calibrated to their perspective, and questions designed to build rapport.
+description: Generates a tailored hiring manager interview prep document for a specific application. Researches the hiring manager's LinkedIn profile, career background, and motivations to surface what they need from this hire, likely probes, STAR stories calibrated to their perspective, and questions designed to build rapport. Use when asked to prepare for a hiring manager interview.
 allowed-tools: Read Write Bash WebSearch WebFetch
 argument-hint: <application-folder-name> <hiring-manager-name or LinkedIn profile>
 ---
+
+Run from `~/Documents/Github/jeremychia/resume/`. `cd` there first, because every path below is relative to it.
 
 `$ARGUMENTS` contains two parts: (1) a full or partial application folder name and (2) the hiring manager's name and/or LinkedIn profile URL, or any biographical information the user has provided inline. Parse these from the input.
 
