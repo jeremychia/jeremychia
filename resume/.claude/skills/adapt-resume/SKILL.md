@@ -1,9 +1,11 @@
 ---
 name: adapt-resume
-description: Fetches a job posting URL, adapts resume-base.json to match the role, and outputs a tailored JSON, HTML, and PDF inside applications/{base-name}/
+description: Fetches a job posting URL, adapts resume-base.json to match the role, and outputs a tailored JSON, HTML, and PDF inside applications/{base-name}/. Use when asked to tailor or adapt the CV or resume, or write a cover letter, for a job posting.
 allowed-tools: WebFetch Read Write Bash
 argument-hint: <job-posting-url>
 ---
+
+Run from `~/Documents/Github/jeremychia/resume/`. `cd` there first, because every path below is relative to it.
 
 `$ARGUMENTS` is a job posting URL. Work through these steps **in order**, completing each fully before the next. Steps marked **[BLOCKING]** require stopping to wait for user input.
 

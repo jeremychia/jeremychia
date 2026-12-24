@@ -1,9 +1,11 @@
 ---
 name: prep-recruiter-call
-description: Generates a tailored recruiter call preparation document for a specific application, using the saved JD and adapted resume JSON to surface behavioural talking points, STAR stories, and research prompts.
+description: Generates a tailored recruiter call preparation document for a specific application, using the saved JD and adapted resume JSON to surface behavioural talking points, STAR stories, and research prompts. Use when asked to prepare for a recruiter or screening call.
 allowed-tools: Read Write Bash WebSearch WebFetch
 argument-hint: <application-folder-name or partial match>
 ---
+
+Run from `~/Documents/Github/jeremychia/resume/`. `cd` there first, because every path below is relative to it.
 
 `$ARGUMENTS` is a full or partial application folder name (e.g. `lego` or `2026-04-08_lego_senior-analytics-engineer`). Work through these steps **in order**, completing each fully before the next.
 

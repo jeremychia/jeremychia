@@ -1,8 +1,10 @@
 ---
 name: review-applications
-description: Reads all application folders to synthesise patterns across rejections, feedback, and notes — surfaces what is working, what is failing, and what to change in the base resume or approach.
+description: Reads all application folders to synthesise patterns across rejections, feedback, and notes — surfaces what is working, what is failing, and what to change in the base resume or approach. Use when asked to review job applications, rejections or what is working in the job search.
 allowed-tools: Read Bash Write
 ---
+
+Run from `~/Documents/Github/jeremychia/resume/`. `cd` there first, because every path below is relative to it.
 
 No arguments required. Work through these steps **in order, completing each fully before starting the next**.
 

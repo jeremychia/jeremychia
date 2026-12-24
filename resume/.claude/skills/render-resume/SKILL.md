@@ -1,8 +1,10 @@
 ---
 name: render-resume
-description: Renders resume-base.json into a one-page ATS-optimised HTML and PDF, ready to attach to job applications
+description: Renders resume-base.json into a one-page ATS-optimised HTML and PDF, ready to attach to job applications. Use when asked to render, rebuild or export the base resume or CV to PDF.
 allowed-tools: Read Write Bash
 ---
+
+Run from `~/Documents/Github/jeremychia/resume/`. `cd` there first, because every path below is relative to it.
 
 Read `resume-base.json`, write an HTML file, then convert it to PDF using Chrome headless.
 
