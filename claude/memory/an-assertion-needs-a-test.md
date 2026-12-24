@@ -26,6 +26,8 @@ matches the tests in the same file. A granularity naming three columns next to a
 uniqueness test on two of them means one of them is wrong, and the diff does not say
 which.
 
+**A model compared against snapshots has the snapshot timestamp in its grain.** A check that keeps the last snapshot of every later month holds one row per snapshot for each data month, not one row. Its `Granularity:` line often leaves the timestamp out, and then the documented key repeats widely. Before writing the test, count repeats on the documented key and on the full key against production. Then drop each extra column in turn, to show that every column in the test is needed. Write the test on the key that comes back with no repeats, and fix the description to match it.
+
 **Why:** a grain claim that is false is a fan-out, and a fan-out multiplies money
 downstream. That is what makes this worth a comment rather than a tidiness note.
 
