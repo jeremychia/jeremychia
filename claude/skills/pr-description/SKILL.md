@@ -16,11 +16,11 @@ essay — every sentence survives in shortened form.
 
 | Measure | Limit |
 | --- | --- |
-| Prose words, checklist excluded | **≤ 300**, aim ~200 |
-| Any one section | ≤ 6 lines |
+| Prose words, checklist and `<details>` excluded | **≤ 200**, aim ~150 |
+| Any one section | ≤ 5 lines |
 | Summary | ≤ 3 sentences, plus a list if the change has parts |
 | Tables | 1 at most, and only where it replaces more prose than it costs |
-| `<details>` blocks | 1 at most |
+| `<details>` blocks | one per validation query, and nothing else collapsed |
 
 **Plain english beats the word count.** Where the two conflict, go over the limit. The limit
 exists to stop waffle, and there are two ways to hit it: cut the waffle, or compress the
@@ -251,7 +251,7 @@ to fix length by compressing vocabulary, which makes it worse.
 Then count, rather than eyeballing it:
 
 ```bash
-sed '/^#* *Checklist/,$d' <path> | wc -w      # hint, not a limit: aim ~200, cap ~300
+sed '/^#* *Checklist/,$d' <path> | sed '/<details>/,/<\/details>/d' | wc -w   # aim ~150, cap 200
 ```
 
 This over-counts — table cells and list items are not prose. If the number is high and the
@@ -280,7 +280,7 @@ words — they cost a handful of words each, the template asks for them, and the
 first thing a reviewer follows. "Evidence for a claim" above means a restated proof in
 prose, not the link to where the decision was made.
 
-Still over? Drop the largest table or `<details>` block and see whether anything is lost,
+Still over? Drop the largest table and see whether anything is lost,
 then move the residue to the ticket and link it. Reduce a section to one line rather than
 deleting it.
 
