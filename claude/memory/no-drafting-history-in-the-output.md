@@ -23,6 +23,12 @@ What gets cut:
 - **the failure being attributed back to the reader's earlier words.** "it's the specific
   failure you said you wanted to avoid" → "it's the failure most worth avoiding."
 
+**A PR body and its replies describe the final state against main.** The reader sees the diff against main and nothing else. "delete three checks that could never fail" drew "is this really still needed?", because those checks were never on main. Before any sentence about a change, run `git show origin/main:<file> | grep <thing>`. No hit means the sentence is drafting history. Keep a change sentence only where the diff shows the change but not its consequence. Also cut that you followed a convention, and a check that passed inside its threshold.
+
+**Review replies rot.** A long reply describing thresholds became wrong once every check went to warn-only. When the PR moves on, rewrite each reply down to the one line that still answers its question. Never delete a reply that answers a standing question.
+
+**Correcting a doc deletes the wrong fact.** Never add a sentence saying an earlier revision claimed it. Afterwards, grep the removed term across the repo and expect zero hits.
+
 **Why:** the reader uses the document, they do not audit how it was built. Drafting history
 makes them re-read for my benefit, and it undercuts the content it is attached to — a
 verified instruction next to an apology reads as unreliable. Where something did go wrong

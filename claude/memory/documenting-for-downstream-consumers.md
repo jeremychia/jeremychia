@@ -17,7 +17,7 @@ a way to act on it:
    entirely.
 3. **Make every storage path a clickable link**, alongside the raw URI — a reader cannot
    paste a `gs://` or `s3://` URI into a browser. Use the resource's own project, and drop
-   the session junk a copied console URL carries.
+   the session junk a copied console URL carries. For a GCS path the shape is `https://console.cloud.google.com/storage/browser/<bucket>/<prefix>?project=<project>`.
 4. **Name the real owning team, never an invented one.** I wrote a plausible-sounding team
    name and was asked to look it up. Where team ownership lives in an
    infrastructure-as-code repo, GitHub team slugs are often the only identity there — so a

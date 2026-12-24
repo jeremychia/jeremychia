@@ -34,6 +34,15 @@ downstream. That is what makes this worth a comment rather than a tidiness note.
 **How to apply:** name the specific claim, name the test that would check it, and say what
 goes wrong if it is false. One comment per file, not one per line.
 
+**When writing descriptions, sweep, don't patch.** Answering only the commented line leaves the same defect in the other files. For every testable claim in every touched yml:
+
+1. Measure it against production: group by the natural entity and count the rows that break it.
+2. If it holds, price the test with a dry run before adding it. Where the test costs more than it is worth, state the measured number in the reply with the test's cost, so the reviewer can overrule.
+3. If it cannot be tested in this PR, qualify the sentence with the real exceptions and file a ticket with the numbers in it.
+4. Fix the wording in every model that repeats the sentence.
+
+The measurement usually finds something. Hundreds of unbalanced double entries were nearly all known exceptions, but three were real defects nobody had spotted.
+
 **Assert it, don't ask it.** Whether a test exists is visible in the file in front of me,
 so "the description says one row per campaign and no test here checks it" is the comment.
 "Are you testing this?" is the same finding phrased as though the repo were unreadable —

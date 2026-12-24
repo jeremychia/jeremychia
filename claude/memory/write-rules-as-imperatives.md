@@ -34,6 +34,8 @@ becomes
 > go.** They fall through to the arms below. If none accepts them, the column comes out NULL
 > and nothing fails.
 
+**Prompt wording that holds for an agent's output:** show the exact layout in a code block, not a prose order. Say 'one sentence per bullet, at most 20 words'. Never cap the critical section. Infer topics rather than predefining them. Keep slack permalinks out of the channel message, since each one unfurls.
+
 **Why:** an instruction buried under its own justification does not get followed. The
 framing is written for the author, who has just worked it out; the reader wants to know
 what to do. It is also a length problem — the explanation is usually most of the words.
@@ -44,6 +46,10 @@ document's own organisation. Where a list sits under a `Flag:` lead-in, noun phr
 already imperative — match the file's existing pattern rather than converting them, but hold
 their bodies to the file's median length. Keep one worked case per rule, at the end, and
 name it as an example rather than deriving the rule from it.
+
+**Drop the "because" after each rule.** My default is rule, justification, illustration: three sentences where one imperative works. "Reconcile with what was already said. Where a case carries a quoted note, or an earlier thread diagnosed the same check, read it first: agree and cite it, or say why this occurrence differs …" became "Read what was said, cite, or state why you believe something differs." Keep a reason only where it changes the decision, such as a threshold's origin or a guardrail's failure mode. Prefer `X → Y` over "where X applies, do Y". Cut "deliberately", "on purpose" and "the reason is".
+
+**For always-loaded prompts and team docs, cut what rots or repeats.** Cut explainers a reader can infer from elsewhere. Cut paths into other teams' files, which go stale silently. Do not restate a rule in the agent prompt and the README when the skill carrying it is always loaded. Use plain words over coined terms: "how many rows is normal", not "the recorded normal". Verify any claim about a pipeline, tool or config against the source: a stale doc once named a pipeline that did not exist, and I argued from it.
 
 Same instinct as [[writing-concise-and-lowercase]] and [[plain-language-in-writeups]],
 applied to documents that instruct rather than report.
