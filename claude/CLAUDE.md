@@ -1,7 +1,9 @@
 # Working preferences
 
-The short version. Each rule has a memory file under `claude/memory/` with the reasoning
-and the failure cases; this file is what should be in mind by default.
+The short version. Each rule has a memory file in `~/.claude/memory/` with the reasoning
+and the failure cases. Read the matching file before acting on a task its hook names.
+
+@~/.claude/memory/MEMORY.md
 
 ## Writing
 
