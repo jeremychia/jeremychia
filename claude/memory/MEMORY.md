@@ -16,7 +16,7 @@
 
 ## messages to people
 
-- [Draft before posting](draft-before-posting.md) — about to send a slack message, reply to review comments, open a new pull request or touch a pending github review: draft it for my review, never send it directly
+- [Draft before posting](draft-before-posting.md) — about to send a slack message, ask for a review, reply to review comments, open a new pull request or touch a pending github review: draft it for my review, never send it directly
 - [Structured questions to business stakeholders](structured-questions-to-business-stakeholders.md) — drafting a slack message or question to finance, accounting or any non-engineer; headline number, problem / proposed solution / numbered questions, in lowercase
 - [Reporting a problem to another team](reporting-a-problem-to-another-team.md) — writing to another engineering team's support channel about their tool failing; what i see, the error verbatim, bare links, one ask, ~80 words
 - [Tickets for others leave design open](tickets-for-others-leave-design-open.md) — writing a ticket a teammate will pick up, or a message to the team that owns a tool: facts and open questions, with done stated as an outcome
