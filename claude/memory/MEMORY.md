@@ -12,6 +12,7 @@
 - [Write rules as imperatives](write-rules-as-imperatives.md) — rule files and skills lead with the verb; cut the framing that precedes the instruction
 - [Charts show the whole set and the source](charts-show-the-whole-set-and-the-source.md) — building an analysis chart, table or page: rank among the full set, and put the quoted source beside every count
 - [Look at what you render](look-at-what-you-render.md) — handing over a page, deck, diagram or interface change: screenshot it and look first, keep mermaid decisions short, one small pull request per interface fix
+- [Formatting google docs](formatting-google-docs.md) — creating, editing or tidying any google doc: calibri, spacing, teal table headers, coloured status cells, dates as tables, pdf check before handover
 
 ## messages to people
 
