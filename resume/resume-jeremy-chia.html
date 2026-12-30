@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Jeremy Jerome Chia - Senior Analytics Engineer</title>
+  <title>Jeremy Chia - Senior Analytics Engineer</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <style>
     :root {
@@ -431,6 +431,8 @@
       <a href="#experience">Experience</a>
       <a href="#education">Education</a>
       <a href="#community">Community</a>
+      <a href="#talks">Talks</a>
+      <a href="#publications">Publications</a>
       <a href="#skills">Skills</a>
     </nav>
     <header>
@@ -449,30 +451,33 @@
     <main>
       <section id="summary" aria-label="Professional Summary">
         <h2>Summary</h2>
-        <p class="summary-text">
-          Senior Analytics Engineer with 6+ years of experience bridging finance and data engineering across APAC and Europe.
-          Specialises in dbt, BigQuery, Apache Spark, and Snowflake to build scalable data models and analytics infrastructure that
-          drive measurable business impact. Chartered Accountant background provides deep expertise in finance data domains,
-          controls, and reporting.
-        </p>
+        <p class="summary-text">I'm a Chartered Accountant turned Analytics Engineer, from Singapore and based in Berlin, with finance data work across APAC and Europe. I build finance data products that people can trust and explore for themselves, and I do my best work with clear goals and the autonomy to decide how.</p>
       </section>
 
       <section id="experience" aria-label="Professional Experience">
         <h2>Experience</h2>
 
         <article class="item">
-          <h3>Senior Analytics Engineer, Shipping Finance</h3>
+          <h3>Senior Analytics Engineer, Finance</h3>
           <div class="subline">
             <span>Vinted GmbH - Berlin, Germany / Vilnius, Lithuania</span>
             <span>Aug 2023 &ndash; Present</span>
           </div>
           <ul>
-            <li>Own end-to-end finance-ready shipping cost and revenue models in <abbr title="data build tool">dbt</abbr>, BigQuery, and Looker, used as the single source of truth by Finance Ops and Group Reporting during month-end close.</li>
-            <li>Designed and implemented layered data quality controls (dbt tests, reconciliations, anomaly detection), reducing misstatement risk by 90% on &euro;40m of exposure.</li>
-            <li>Embedded a risk-based control framework into core datasets, detecting carrier billing discrepancies and recovering &euro;1.6m in overcharges.</li>
-            <li>Built and extended monitoring and observability (freshness, completeness, volume and metric drift) for critical pipelines, improving time-to-detect and time-to-resolve incidents for Finance stakeholders.</li>
-            <li>Optimised Spark and BigQuery workloads and storage patterns, cutting pipeline runtimes by 75% and cloud compute costs by 15% while maintaining SLAs.</li>
-            <li>Partner with Finance to translate plain-language requirements and definitions into documented metrics and data models, enabling self-serve analysis and smoother change management when logic evolves.</li>
+            <li>Shaped the architecture for one shared exchange-rate source at the company's e-money institution, by writing the design RFC.</li>
+            <li>Made exchange rates more reliable for 4 teams, moving worst-case delivery from 04:05 to 01:20 UTC by removing a fragile dependency.</li>
+            <li>Partnered with accounting, tax, treasury, FP&amp;A and finance control on 19 accounting and tax rules I proposed, 17 adopted unchanged.</li>
+            <li>Automated interest accruals that match Treasury to the cent, and brought 1.5m missing card payments and refunds into reconciliation.</li>
+            <li>Recovered €1.6m in carrier overcharges by building a risk-based control framework that detects billing discrepancies.</li>
+            <li>Reduced misstatement risk by 90% on €40m by building data tests, reconciliations and anomaly detection.</li>
+            <li>Removed €1.45m of double-counted carrier cost before close, and froze closed months so a data fix cannot rewrite a reported period.</li>
+            <li>Made finance controls traceable over time with a daily history of 1,500+ checks, which surfaced 7 failures that latest-result views hid.</li>
+            <li>Raised testing standards across all of the company's dbt projects with a linter rule, after finding 30 data tests that had never run.</li>
+            <li>Strengthened a national VAT filing by testing 22 proposed controls over 1.15bn invoice lines and shipping 25 build-blocking tests.</li>
+            <li>Cut pipeline runtimes by 75% and query volume by 1.5TB a day by redesigning incremental models, which cut compute costs by 15%.</li>
+            <li>Grew team capability by coaching a new Analytics Engineer to deliver 7 of 8 tickets, and posting 9 themes that became review rules.</li>
+            <li>Kept the Finance Data Control team delivering for four months, with no critical deliverable missed, by setting priorities as informal lead.</li>
+            <li>Raised dbt unit test coverage from under 1% to over 50% by generating test data with AI and writing a guide teammates adopted.</li>
           </ul>
         </article>
 
@@ -483,12 +488,11 @@
             <span>Jul 2022 &ndash; Aug 2023</span>
           </div>
           <ul>
-            <li>Built a centralised data transformation layer in <abbr title="data build tool">dbt</abbr> and Snowflake, integrating data from Salesforce, Stripe,
-              Twilio, and backend systems to power finance and operational analytics.</li>
-            <li>Led finance reporting transformation using Looker dashboards and iterative delivery, saving 5 FTE days per
-              month in the month-end close process.</li>
-            <li>Partnered with data engineering and business teams to harden data pipelines, improving SLA (Service Level Agreement) attainment from 88%
-              to 97%.</li>
+            <li>Owned the Finance Data Products roadmap as the sole finance data analyst — aligning priorities with company OKRs and acting as product manager, data analyst, and analytics engineer in one role.</li>
+            <li>Built a centralised data transformation layer in dbt and Snowflake — ingesting data via Fivetran from Salesforce, Stripe, Twilio, and backend systems — to power finance and operational analytics across the business.</li>
+            <li>Led finance reporting transformation using Looker dashboards, saving 5 FTE days per month in month-end close.</li>
+            <li>Partnered with data engineering and business teams to harden data pipelines, improving SLA attainment from 88% to 97%.</li>
+            <li>Mentored and onboarded three new team members to the data stack, accelerating their time-to-productivity.</li>
           </ul>
         </article>
 
@@ -499,11 +503,10 @@
             <span>Mar 2020 &ndash; Mar 2022</span>
           </div>
           <ul>
-            <li>Led 11 finance digital transformation projects for listed companies across APAC (SGX, HKEX, KLSE, ASX), from
-              requirements to go-live.</li>
-            <li>Designed consolidation and budgeting solutions using LucaNet and Power BI, achieving up to 50% reduction in
-              reporting and planning cycle times.</li>
+            <li>Led 11 finance digital transformation projects for listed companies across APAC (SGX, HKEX, KLSE, ASX), from requirements to go-live.</li>
+            <li>Designed consolidation and budgeting solutions in LucaNet and Power BI, cutting reporting and planning cycle times by up to 50%.</li>
             <li>Delivered client enablement sessions and documentation, achieving average satisfaction scores of 4.5 / 5.</li>
+            <li>Appointed as Culture Ambassador for Singapore, driving internal initiatives that improved employee NPS by 20 points.</li>
           </ul>
         </article>
 
@@ -514,12 +517,9 @@
             <span>Jul 2019 &ndash; Mar 2020</span>
           </div>
           <ul>
-            <li>Developed Power BI and Tableau dashboards to assess performance of 140 staff across 5 process areas, improving
-              transparency of service delivery KPIs.</li>
-            <li>Streamlined service delivery reporting across 300 entities in 6 business units by coordinating
-              cross-functional stakeholders, improving timeliness and data consistency.</li>
-            <li>Automated 3 manual finance workflows using UiPath RPA (Robotic Process Automation) integrated with SAP, saving 50 person-hours per month and
-              freeing the team for higher-value analysis.</li>
+            <li>Developed Power BI and Tableau dashboards to track KPIs for 140 staff across 5 process areas, improving service delivery transparency.</li>
+            <li>Streamlined service delivery reporting across 300 entities in 6 business units by coordinating cross-functional stakeholders, improving data consistency and timeliness across Finance and Operations.</li>
+            <li>Automated 2 manual finance workflows using UiPath RPA integrated with SAP, saving 50 person-hours per month and freeing the wider team to focus on higher-value work and problem-solving.</li>
           </ul>
         </article>
       </section>
@@ -528,15 +528,14 @@
         <h2>Education</h2>
 
         <article class="item">
-          <h3>MSc, Big Data and Business Analytics (Mention Tr&egrave;s Bien)</h3>
+          <h3>MSc, Big Data and Business Analytics (Mention Très Bien)</h3>
           <div class="subline">
-            <span>&Eacute;cole Sup&eacute;rieure de Commerce de Paris (ESCP) Business School - Paris and Berlin</span>
+            <span>École Supérieure de Commerce de Paris (ESCP) Business School - Paris and Berlin</span>
             <span>Sep 2021 &ndash; Dec 2022</span>
           </div>
           <ul>
-            <li>Graduated as Valedictorian; awarded French Excellence Master Scholarship (Embassy of France in Singapore).</li>
-            <li>Best Thesis Award: NLP-based topical and sentiment analysis of sustainability reports and their relationship with
-              corporate financial performance in Singapore.</li>
+            <li>Ranked 7th globally in QS Business Master's Rankings 2024 for Business Analytics; awarded French Excellence Master Scholarship.</li>
+            <li>Best Thesis Award: NLP-based analysis of sustainability disclosures and their impact on corporate financial performance across markets.</li>
           </ul>
         </article>
 
@@ -547,9 +546,8 @@
             <span>Aug 2016 &ndash; Jul 2019</span>
           </div>
           <ul>
-            <li>Dean&rsquo;s List (AY 2016/2017).</li>
-            <li>Recipient of Isetan Foundation Scholarship and Temasek Foundation International Leadership Enrichment and
-              Regional Networking (TFI-LeaRN) Programme scholarship for exchange at the University of Hong Kong.</li>
+            <li>Ranked 2nd in Asia in QS World University Rankings by Subject 2023 for Accounting and Finance; graduated with Highest Distinction.</li>
+            <li>Dean's List (AY 2016/2017); Isetan Foundation Scholarship; awarded TFI-LeaRN exchange scholarship to the University of Hong Kong.</li>
           </ul>
         </article>
       </section>
@@ -564,12 +562,23 @@
             <span>Aug 2018 &ndash; Present</span>
           </div>
           <ul>
-            <li>Led expansion of operations to Singapore and managed 30 interns over 3 years to scale collections and impact
-              programmes.</li>
-            <li>Oversaw finance and regulatory compliance, including preparation of financial statements and coordination of
-              year-end audits.</li>
-            <li>Designed Looker Studio dashboards for impact, operations, and finance reporting to inform board-level
-              decision-making.</li>
+            <li>Led expansion of operations to Singapore and managed 30 interns over 3 years to scale collections and impact programmes.</li>
+            <li>Oversaw finance and regulatory compliance, including preparation of financial statements and coordination of year-end audits.</li>
+            <li>Designed Looker Studio dashboards for impact, operations, and finance reporting to inform board-level decision-making.</li>
+            <li>Co-planned a fundraising cycling trip across Guangdong for 30 participants, raising HK$90,000 for Soap Cycling Hong Kong.</li>
+          </ul>
+        </article>
+
+        <article class="item">
+          <h3>Teaching Assistant, Information Technology</h3>
+          <div class="subline">
+            <span>Nanyang Technological University - Singapore</span>
+            <span>Aug 2017 &ndash; May 2019</span>
+          </div>
+          <ul>
+            <li>Assisted three undergraduate seminar groups (45 students each) per semester for AB1401 Technological Innovations and Developments.</li>
+            <li>Provided feedback on weekly student submissions covering technology trends and developments.</li>
+            <li>Produced supplementary instructional material on Microsoft Excel to support student learning.</li>
           </ul>
         </article>
 
@@ -580,12 +589,65 @@
             <span>Mar 2023 &ndash; Jun 2025</span>
           </div>
           <ul>
-            <li>Designed and delivered Python and Data Analytics curriculum to 60+ students across three semesters at a
-              non-profit tech school serving migrants and marginalised communities.</li>
-            <li>Co-created a 13-week syllabus combining instructional content and case-study projects with an eight-person
-              teaching team.</li>
+            <li>Designed and delivered a Python and Data Analytics curriculum to 60+ students across three semesters at a non-profit tech school in Berlin that supports migrants and marginalised communities.</li>
+            <li>Co-created a 13-week syllabus combining instructional content and case-study projects with an eight-person teaching team.</li>
+            <li>Achieved a class progression rate of 80% against the school average of 50%.</li>
           </ul>
         </article>
+      </section>
+
+      <section id="talks" aria-label="Talks and Presentations">
+        <h2>Talks and Presentations</h2>
+
+        <article class="item">
+          <h3>Moderator: Analytics Engineering Career Panel</h3>
+          <div class="subline">
+            <span>dbt Community Meetup, Vinted Berlin - Berlin, Germany</span>
+            <span>Sep 2026</span>
+          </div>
+        </article>
+
+        <article class="item">
+          <h3>Analytics Testing Strategy</h3>
+          <div class="subline">
+            <span>Data Maker's Fest - Porto, Portugal</span>
+            <span>May 2026</span>
+          </div>
+        </article>
+
+        <article class="item">
+          <h3>Analytics Testing Strategy</h3>
+          <div class="subline">
+            <span>Forward Data Conference - Paris, France</span>
+            <span>Nov 2025</span>
+          </div>
+        </article>
+
+        <article class="item">
+          <h3>Talk Moderator and Host: Cost Optimisation</h3>
+          <div class="subline">
+            <span>dbt Community Meetup, Vinted Berlin - Berlin, Germany</span>
+            <span>Sep 2025</span>
+          </div>
+        </article>
+
+        <article class="item">
+          <h3>Building and Analysing a Structured Dataset of Singapore's Parliamentary Speeches</h3>
+          <div class="subline">
+            <span>MDS Fest 3.0 - Online</span>
+            <span>May 2025</span>
+          </div>
+        </article>
+      </section>
+
+      <section id="publications" aria-label="Publications">
+        <h2>Publications</h2>
+        <div class="item">
+          <p>Lui, G., Chia, J., &amp; Shum, C. (2024). Impact of Sustainability Disclosures on Financial Performance: A Natural Language Processing Perspective. <em>Proceedings of the 57th Hawaii International Conference on System Sciences (HICSS), pp. 864–874.</em></p>
+        </div>
+        <div class="item">
+          <p>Teoh, T. T., Heng, Q. K., Chia, J. J., Shie, J. M., Liaw, S. W., Yang, M., &amp; Nguwi, Y. Y. (2019). Machine learning-based corporate social responsibility prediction. <em>IEEE International Conference on Cybernetics and Intelligent Systems (CIS) and IEEE Conference on Robotics, Automation and Mechatronics (RAM), pp. 501–505.</em></p>
+        </div>
       </section>
 
       <section id="skills" aria-label="Skills and Certifications">
@@ -593,9 +655,11 @@
         <div class="item">
           <strong>Technical</strong>
           <ul>
-            <li><strong>Programming and Data Engineering:</strong> Python, SQL, R, Scala, dbt, Apache Spark.</li>
-            <li><strong>Data Warehousing and Databases:</strong> Google BigQuery, Snowflake.</li>
+            <li><strong>Data Engineering:</strong> Python, SQL, dbt, Google BigQuery, Snowflake, Apache Airflow, R, Scala.</li>
             <li><strong>Analytics and Visualisation:</strong> Looker, Looker Studio, Tableau, Microsoft Power BI.</li>
+            <li><strong>Data Quality and DevOps:</strong> Elementary, dbt tests, GitHub Actions, Git.</li>
+            <li><strong>AI-Assisted Development:</strong> Claude, Cursor, GitHub Copilot.</li>
+            <li><strong>Data Mining and ML Platforms:</strong> Knime, Azure ML Studio, Dataiku.</li>
             <li><strong>Finance and Automation Tools:</strong> LucaNet, UiPath, SAP.</li>
           </ul>
         </div>
@@ -603,7 +667,7 @@
         <div class="item">
           <strong>Certifications</strong>
           <ul>
-            <li>Chartered Global Management Accountant (<abbr title="Chartered Global Management Accountant">CGMA</abbr>).</li>
+            <li>Chartered Global Management Accountant (CGMA).</li>
             <li>Microsoft Certified: Data Analyst Associate.</li>
             <li>LucaNet Certified Professional - Financial Performance Management.</li>
           </ul>
@@ -612,7 +676,7 @@
         <div class="item">
           <strong>Languages</strong>
           <ul>
-            <li>English (Native / C2), Mandarin (B2), Cantonese (B2), German (A1), French (A1).</li>
+            <li>English (Native / C2), Mandarin (B2), Cantonese (B2), German (A2), French (A1).</li>
           </ul>
         </div>
 
