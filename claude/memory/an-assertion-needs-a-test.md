@@ -32,7 +32,7 @@ which.
 downstream. That is what makes this worth a comment rather than a tidiness note.
 
 **How to apply:** name the specific claim, name the test that would check it, and say what
-goes wrong if it is false. One comment per file, not one per line.
+goes wrong if it is false. Post the full comment once per file; on each other line with the same claim, name it in one sentence and link the full comment. A grain our own sql builds gets a unit test, not a data test ([[coding-checklist-from-team-reviews]]).
 
 **When writing descriptions, sweep, don't patch.** Answering only the commented line leaves the same defect in the other files. For every testable claim in every touched yml:
 

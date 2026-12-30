@@ -90,7 +90,7 @@ description: Design, build, review or change a LookML dashboard so every tile su
 
 - **Write the observations into the message that shares the dashboard.** Lead with the headline number, then each finding with its size, then numbered questions.
 - **Explain any data issue there to the person it affects**, with the ticket and who is deciding on it.
-- **Draft the message first**, and post it only once it is approved.
+- **Create the message as a Slack draft** and share its link. Never send it.
 
 ## Worked cases
 

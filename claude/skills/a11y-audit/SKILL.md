@@ -163,7 +163,7 @@ Confirm the file to edit first (Step 1: generated or source). Check `git status`
 
 Fix one finding at a time with Edit. Make the smallest change: a token colour, an attribute, a `div` to a `button`. Never restyle the page. Re-run the contrast script on every colour changed and show the new ratio. Mark a finding fixed only when the edit is in the file and a browser check (Step 3b) shows it works.
 
-If the user asks for one commit per change, commit after each finding with a message like `a11y: <what changed>`. Follow the repo's commit rules and the user's attribution rules. Never push unless asked. Offer it, and check `git fetch` shows the branch is not behind first.
+If the user asks for one commit per change, commit after each finding with a message like `fix(a11y): <what changed>`. Follow the repo's commit rules and the user's attribution rules. Never push unless asked. Offer it, and check `git fetch` shows the branch is not behind first.
 
 Pitfalls seen while fixing:
 - Order of declarations. A `let` or `const` used by a function that runs at load time must be declared above the call (a `let` declared lower down is in its temporal dead zone). Function declarations hoist, `let` does not.

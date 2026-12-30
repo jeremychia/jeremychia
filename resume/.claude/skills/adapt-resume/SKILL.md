@@ -13,7 +13,7 @@ Run from `~/Documents/Github/jeremychia/resume/`. `cd` there first, because ever
 
 ## Step 1 — Fetch and analyse the job posting
 
-Fetch `$ARGUMENTS` with WebFetch. Do two layers of analysis:
+Fetch `$ARGUMENTS` with `curl -sL` and extract the posting text. If the page needs JavaScript, use WebFetch and ask it for the full posting text verbatim. Do two layers of analysis:
 
 ### Layer A — Surface extraction
 - **Company name** (slug: lowercase, hyphens)
@@ -211,7 +211,7 @@ Max 3 sentences. Do not repeat a bullet's result in the summary. A result that a
 **Bullet style for the current role (agreed 2026-12-02):**
 - **Outcome first, method second (XYZ).** Open with the change caused, in the reader's language (trusted numbers, rules the business agreed, failures made visible), then add the method with "by ..." (e.g. "by sizing each change in the data first", "by de-duplicating it against the ledger"). Use a baseline where one exists (e.g. €133k instead of €67k) because it answers "is that a lot?".
 - **Abstract enough for impact, with one anchor.** Each bullet states the larger outcome and carries one proof point. Without an anchor the line is an unverifiable claim.
-- **Round, do not over-specify.** Use 1.5m, about €1.5m, 1,500+, "most", not 1,528,366, €1.45m, 1,514, "14 of 16". Keep small counts exact when they are easy to check (5 exports, 3 checks). Do not list a count the source cannot back up (the 16 rules did not tie out to the evidence table).
+- **Round, do not over-specify, when writing the base resume.** When adapting, keep the base's figures as they are. Use 1.5m, about €1.5m, 1,500+, "most", not 1,528,366, €1.45m, 1,514, "14 of 16". Keep small counts exact when they are easy to check (5 exports, 3 checks). Do not list a count the source cannot back up (the 16 rules did not tie out to the evidence table).
 - **Drop detail that is not worth highlighting** (e.g. "all 29 nights"). Prefer a timespan or a comparison over a raw row count ("missing since June").
 - **One line per bullet.** If a bullet wraps by a few words, cut words, not meaning. Verify with the rendered PDF text.
 - **Frame honestly.** The rules work is analytics and finance bridging (turning accounting and tax judgment into data rules that Accounting, Tax, Treasury, FP&A and Finance Control agree). Do not call it analytics-and-backend collaboration; use a separate source-fix bullet for that.
@@ -253,7 +253,7 @@ After writing the JSON, review every line of the summary and all bullets against
 - [ ] No bullet contains "demonstrating ability to", "showcasing expertise in", "with a track record of", "leveraging", "utilizing"
 - [ ] No bullet stacks more than one unrelated achievement — split it if so
 - [ ] No bullet ends with a gerund tail ("...delivering X while maintaining Y" → two sentences)
-- [ ] No bullet exceeds 2 lines — if it does, it is trying to do too much; split or trim
+- [ ] No bullet exceeds 2 lines, and current-role bullets fit on one — if it does, it is trying to do too much; split or trim
 - [ ] Every bullet in the most recent role leads with the impact, not the method
 - [ ] The first bullet of each role directly addresses the JD's top responsibility
 
@@ -393,7 +393,7 @@ Before generating the cover letter, run this checklist and report any failures:
 1. **Page count:** PDF renders as exactly 1 page. (Check pdfinfo output from Step 8, or open in Preview.)
 2. **ATS keywords:** All `pillHighlights` keywords appear in visible resume text. (Verified in Step 7.)
 3. **Company/role match:** The company name and job title in the JSON `meta` match the JD.
-4. **No personal pronouns:** Summary contains none of: I, my, me, we, our.
+4. **First person:** Summary is in Jeremy's own first-person voice (Step 5 summary checklist).
 5. **Metrics preserved:** All quantified figures from base resume (€1.6m, 90%, 75%, 88%→97%) that were included are unchanged.
 6. **Facts lock:** Employer names, dates (to the month), locations, and job titles in the adapted JSON match `resume-base.json` exactly — no title, employer, or date drift introduced while tailoring.
 
@@ -501,7 +501,7 @@ This reduces education LU from 5.3 → 4.3 per institution and produces lines th
 
 ### Orphan-fixing strategy (from 2026-06-20 session)
 
-Fixing orphans through small wording changes is iterative and slow. The root fix is in the base resume: bullets should be written to land either cleanly under 731px (one line) or richly over 1024px (two full lines). The 731–1024px zone is a trap — avoid it at source. When adapting, if a bullet lands in the orphan zone after rephrasing, either:
+Current-role bullets keep to one line (bullet style, Step 4); this applies to older roles and education. Fixing orphans through small wording changes is iterative and slow. The root fix is in the base resume: bullets should be written to land either cleanly under 731px (one line) or richly over 1024px (two full lines). The 731–1024px zone is a trap — avoid it at source. When adapting, if a bullet lands in the orphan zone after rephrasing, either:
 1. Trim to <731px first (often just a few words), or
 2. Extend to >1024px (add context or a secondary outcome).
 Do not try to hit 1024px exactly — the pixel model is approximate and you will oscillate. Aim for 1040px+ to give headroom.

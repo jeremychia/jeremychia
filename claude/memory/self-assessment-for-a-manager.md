@@ -13,14 +13,14 @@ Jeremy rewrote my version as the model. The content was the same. The shape was 
 - **Highlights before any table.** Four bullets, each with a bold label and its **bold number**: "**Financial integrity:** kept **~€2.7m** of cost out of the wrong period". The detailed impact table follows under its own sub-heading.
 - **Framework table columns:** dimension (bold), expectation, my evidence, current level, gap to the next level.
   - **Expectation:** phrase it as a contrast, "design complex architectures alone (IC3) vs. enable others to do so (IC4)".
-  - **Current level:** bold, in one fixed format: `IC3`, `IC3 (IC4 in part)`, `IC3 in part`, `Met` or `Gap`.
+  - **Current level:** bold, in one fixed format: `Strong`, `Partial` or `Not yet` toward the target level (see evidence levels below).
   - **Gap cell:** never "—". A strong dimension still names its next increment.
   - **Split every gap in two.** Use one column for what my own behaviour can close, and one for what needs an opportunity: a scope, a role, a mentee, a seat in planning, or a business need. The framework says IC4 needs a business need, so a gap in that column is not mine to close alone. It is a question for the manager.
 - **The framework's definition goes in a blockquote** above the table. One or two sentences.
 - **Growth actions are a numbered list, not a wide table.** Each one gets a named title in bold ("Enable, rather than do") and its dimensions in italics. Mark each as **Behaviour** (I act) or **Opportunity** (ask the manager). Group the opportunities into one action to discuss. Under it go three labelled lines: **Action**, **Done when**, **Target**. A six-column table crams the action into a cell nobody can read.
 - **Two tracks go in one document.** When both IC4 and PL4 are in play, he wants them side by side, not in separate docs. Add a "two tracks at a glance" table, then one assessment part per framework. Give one growth-action list, grouped as shared, IC4 only, PL4 only and opportunities, so the gaps both tracks share are closed once.
 - **Weekly log: one heading per week, with bullets under it**, not table rows. Each bullet starts with a past-tense verb ("Converted", "Patched", "Traced"). Value tags go at the end in brackets, e.g. `[Ownership / Co-create]`.
-- **Standard capitalisation:** sentences start with a capital letter, and acronyms keep theirs (GB, VAT, MEC, CI). This doc is read by a manager outside code review, so the lowercase rule in [[writing-concise-and-lowercase]] does not apply to it. Headings stay in sentence case, per [[readme-built-for-skimming]].
+- **Standard capitalisation:** sentences start with a capital letter, and acronyms keep theirs (GB, VAT, MEC, CI). This doc is read by a manager outside code review, so the lowercase rule in [[writing-concise-and-lowercase]] does not apply to it. Headings stay in sentence case, never Title Case.
 
 **Then review it as a career coach and as a staff engineer.** Jeremy asked for both passes, and each found real gaps:
 

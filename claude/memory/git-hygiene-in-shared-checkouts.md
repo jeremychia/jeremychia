@@ -28,7 +28,7 @@ when another session is visibly mid-commit in the shared tree.
   push/pop cycle of yours reshuffles other sessions' stashes — one observed stash pushed
   another session's parked work down to `stash@{1}`. The pop restored it, but an
   interrupted turn would have left it buried. Save work with
-  `git diff > <scratchpad>/x.patch` and `git apply` instead.
+  `git diff > ../<repo>-wip.patch` and `git apply` instead, never in the scratchpad ([[scratchpad-is-not-durable]]).
 - One branch per ticket, named `<ISSUE-KEY>-kebab-slug` where the project uses ticket keys.
 
 **Why:** the failure is silent. A commit on the wrong branch looks fine locally and only

@@ -10,7 +10,7 @@ when a ticket is for someone else to pick up, give the facts, the reference mate
 - **write the definition of done as outcomes.** "a rule would have caught the bug in that pull request", not the steps of my preferred design.
 - **turn "proposal" and "timeline" into questions.** facts that inform a question stay inside it, but no recommended answer.
 - **keep the problem, the evidence, the sizing and any precedent**, such as how a similar rule was rolled out before.
-- **the same holds for a message to the team that owns a tool.** come with the problem, not a fix list. main message: symptom, impact, our workaround, and "could you help us understand whether this is expected". thread: what i was trying to do, what i set up, what i expected, what happened, then questions. where their code seems to cause it, say "it looks like…", never "change x".
+- **the same holds for a message to the team that owns a tool, about a behaviour that may be by design.** an error from their tool takes [[reporting-a-problem-to-another-team]] instead. come with the problem, not a fix list. main message: symptom, impact, our workaround, and "could you help us understand whether this is expected". thread: what i was trying to do, what i set up, what i expected, what happened, then questions. where their code seems to cause it, say "it looks like…", never "change x".
 
 **Why:** a prescribed design takes the thinking away from the person who owns the work. it reads as a spec to implement rather than a problem to solve.
 

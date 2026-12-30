@@ -34,7 +34,7 @@ becomes
 > go.** They fall through to the arms below. If none accepts them, the column comes out NULL
 > and nothing fails.
 
-**Prompt wording that holds for an agent's output:** show the exact layout in a code block, not a prose order. Say 'one sentence per bullet, at most 20 words'. Never cap the critical section. Infer topics rather than predefining them. Keep slack permalinks out of the channel message, since each one unfurls.
+**Prompt wording that holds for an agent's output:** show the exact layout in a code block, not a prose order. Say 'one sentence per bullet, at most 20 words'. Never cap the critical section. Infer topics rather than predefining them. Keep slack permalinks out of the channel message, since each one unfurls; put them in the first thread reply.
 
 **Why:** an instruction buried under its own justification does not get followed. The
 framing is written for the author, who has just worked it out; the reader wants to know

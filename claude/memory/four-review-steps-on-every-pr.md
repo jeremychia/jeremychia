@@ -14,4 +14,4 @@ run these four steps on every pull request, my own and others'. each needs data 
 
 **Why:** these are the questions that find bugs a passing ci run hides. each one has caught a real defect that the author's own validation missed.
 
-**How to apply:** as a prompt: "review this pr as the engineer who will own it after merge. follow every documented procedure for a new value; walk a row across each lookback; propose a warn test for each expected zero; say which layer stops scaling and the real cost gap. keep each comment to 1–3 sentences and mark nits." Related: [[what-colleagues-catch-on-my-prs]], [[check-your-work-like-a-staff-engineer]].
+**How to apply:** as a prompt: "review this pr as the engineer who will own it after merge. follow every documented procedure for a new value; walk a row across each lookback; propose a warn test for each expected zero; say which layer stops scaling and the real cost gap. keep each comment to 1–3 short paragraphs and mark nits." Related: [[what-colleagues-catch-on-my-prs]], [[check-your-work-like-a-staff-engineer]].

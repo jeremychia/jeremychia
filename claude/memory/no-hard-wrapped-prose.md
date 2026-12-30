@@ -15,4 +15,4 @@ Where wrapping still applies: SQL and code inside fences, inline code comments, 
 
 **Why:** the line breaks are invisible when it renders and ugly everywhere else, and they make a one-word edit look like a rewritten paragraph in review.
 
-**How to apply:** write the paragraph, do not wrap it, and let the tool reflow. If a long line is uncomfortable to write, that is a sign the sentence is too long — split the sentence, not the line. See [[writing-concise-and-lowercase]], which wants sentences under about 16 words in any case.
+**How to apply:** write the paragraph, do not wrap it, and let the tool reflow. If a long line is uncomfortable to write, that is a sign the sentence is too long — split the sentence, not the line. See [[plain-language-in-writeups]], which wants sentences under about 16 words in any case.

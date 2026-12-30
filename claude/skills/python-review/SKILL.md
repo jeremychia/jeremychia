@@ -35,7 +35,7 @@ Run these checks on every Python change before asking for review.
 ## 5. Answer review comments
 
 - **Make one commit per review comment.** One change can answer several comments on the same point; name that commit in each of their threads.
-- **Reply in each thread with the commit link** and one or two sentences on what changed.
+- **Draft a reply for each thread in chat**, with the commit link and one or two sentences on what changed. Post only the replies that are approved.
 - **Move or delete your own review notes that the change made outdated.** Edit the note in place, rather than repost it, when other people have replied under it.
 
 ## Worked cases

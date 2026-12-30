@@ -67,7 +67,7 @@ Run these checks on every test a PR adds or changes. Each rule names what to che
 
 - **State the rule and why a breach matters** in plain words.
 - **Give the usual cause.** It must be one the test's window can see.
-- **End on an imperative and an owner:** "<team> needs to fix it. <Verb> …, and tell <full name> in <team> …".
+- **End on an imperative and an owner:** "<team> needs to fix it. <Verb> …, and tell <full name> in <team> …". Say whether the warning clears by itself after the next run.
 - **Look up every contact** from the table's labels or its owning repo. Use full names throughout.
 - **Make every claim match the code.** Check that "this stops the upload" matches the severity, and that "this watches closed months" matches the date logic.
 - **Move evidence, dates and rationale to the PR.** That includes thresholds' measurements, incident examples, and arguments against alternatives nobody proposed.

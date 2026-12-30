@@ -19,7 +19,7 @@ essay — every sentence survives in shortened form.
 | Prose words, checklist and `<details>` excluded | **≤ 200**, aim ~150 |
 | Any one section | ≤ 5 lines |
 | Summary | ≤ 3 sentences, plus a list if the change has parts |
-| Tables | 1 at most, and only where it replaces more prose than it costs |
+| Tables | 1 at most, and only where it replaces more prose than it costs; a big change with distinct parts gets a table per grouping |
 | `<details>` blocks | one per validation query, and nothing else collapsed |
 
 **Plain english beats the word count.** Where the two conflict, go over the limit. The limit
@@ -244,6 +244,8 @@ URL is worse than an admitted gap: it looks checkable, so nobody checks it. Writ
 
 ## 5. Read it back, then cut by category
 
+**Improving an existing body is not a rewrite.** Keep every piece of content already in it, change only order, headings, sentences and casing, and suggest cuts in the reply. Skip the budget and the cuts below.
+
 **First, read it as someone who has not seen the diff.** Every word that only makes sense
 with the files open is a rewrite, not a cut. Do this before counting: the count tempts you
 to fix length by compressing vocabulary, which makes it worse.
@@ -293,7 +295,7 @@ deleting it.
 4. Offer — do not run unprompted — the command to apply it:
 
 ```bash
-gh pr create  --title "<title>" --body-file <path>   # new PR
+gh pr create  --draft --title "<title>" --body-file <path>   # new PR
 gh pr edit    --body-file <path>                     # existing PR
 ```
 

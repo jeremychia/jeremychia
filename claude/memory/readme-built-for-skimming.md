@@ -37,7 +37,7 @@ That example also had defects: jargon ("structural data drift", "ingestion bound
 - **Then one label per rule**, named for the rule: `Threshold:`, `Precedence:`, `Batches:`, `Tests:`, `Refresh:`.
 - **`Granularity:` and `Filter:` get their own lines too.** Keep any keywords a linter requires, word for word.
 - **Short sentences, standard capitalisation after the label**, and never hard-wrapped.
-- **Only what the table holds and how it is built.** Leave out what tests check, why each exclusion exists and how to rebuild it. Those belong on the test, the column or the README. Asked to cut, a 2,500-character description came down to about 1,500 by dropping a tests paragraph and the reasons behind each filter. Aim for under ~1,500 characters.
+- **Only what the table holds and how it is built.** Leave out what tests check, the evidence behind each exclusion and how to rebuild it. Keep the business reason for a rule to one clause. Those belong on the test, the column or the README. Asked to cut, a 2,500-character description came down to about 1,500 by dropping a tests paragraph and the reasons behind each filter. Aim for under ~1,500 characters.
 
 That example had defects too. Five of its claims were wrong against the code. It said the table held "every" record when it held only the ones the model could resolve. It left out one exclusion. It called an append a rebuild. It said a warning always fires when a match on other keys can hide it. It said "grouped by" where the model emits one row per month. Take the structure and re-derive every claim from the SQL.
 

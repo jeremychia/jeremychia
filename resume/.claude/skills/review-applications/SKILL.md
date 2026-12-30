@@ -21,12 +21,13 @@ For each folder, check which of these files exist:
 - `notes.md` — Jeremy's own notes on the process, interview, or outcome
 - `recruiter-prep.md` — exists if a recruiter call happened
 - `hiring-manager-prep.md` — exists if a hiring manager interview happened
+- `{base name}-gaps.md` — the gaps `/adapt-resume` found against the job description
 
 Categorise each application into one of:
 - **Active** — no rejection file, recent date
 - **Rejected — early** (rejection with no recruiter call prepped)
 - **Rejected — after recruiter** (recruiter-prep exists, rejected before or after)
-- **Rejected — late stage** (hiring-manager-prep or meet-the-team-prep exists)
+- **Rejected — late stage** (hiring-manager-prep exists, or a meet-the-team-prep file if one was written by hand)
 - **Outcome unknown** — no signal files, older date
 
 ---

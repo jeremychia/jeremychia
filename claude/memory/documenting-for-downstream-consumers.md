@@ -33,8 +33,8 @@ a way to act on it:
 to ask. The provenance of the sentence only matters to the reviewer deciding whether to
 trust it, and that conversation belongs in the PR.
 
-**How to apply:** fix one comment per commit, reply naming the sha, then resolve the
-thread — this is how I asked for it twice. Where a claim really is uncertain, state the
+**How to apply:** fix one comment per commit, draft a reply naming the sha, and once it is
+approved post it and resolve the thread ([[draft-before-posting]]). Where a claim really is uncertain, state the
 fact plainly in the file and put the caveat in the reply.
 [[one-line-comments-and-docstrings]] and [[plain-language-in-writeups]] govern how long it
 is and how it reads; [[verify-before-asserting]] covers the checking.

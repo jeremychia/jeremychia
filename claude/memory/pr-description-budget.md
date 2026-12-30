@@ -15,7 +15,7 @@ are fit to post.
 **Write short first.** Do not draft the full version and trim. Drafting long then cutting
 produces a compressed essay; drafting short produces the right thing.
 
-**Budget, countable before posting.** `sed '/^#* *Checklist/,$d' body.md | sed '/<details>/,/<\/details>/d' | wc -w` ≤ **200**, aiming ~150. No section over 5 lines. Summary ≤ 3 sentences. One table at most, and only where it replaces more prose than it costs. One `<details>` per validation query, and nothing else collapsed. The count skips `<details>`, so a collapsed query never buys back prose.
+**Budget, countable before posting.** `sed '/^#* *Checklist/,$d' body.md | sed '/<details>/,/<\/details>/d' | wc -w` ≤ **200**, aiming ~150. No section over 5 lines. Summary ≤ 3 sentences. One table at most, and only where it replaces more prose than it costs. A big change with distinct parts is the exception, below. One `<details>` per validation query, and nothing else collapsed. The count skips `<details>`, so a collapsed query never buys back prose.
 
 **Delete by category, not by sentence.** These all went in one 948-word body, ~6x over:
 
@@ -36,7 +36,7 @@ produces a compressed essay; drafting short produces the right thing.
 
 **Bullets are the first draft in every repo, template or none.** A ~150-word body of four prose paragraphs was still rejected as "too wordy, just bullet points please". One fact per bullet, no connecting sentences, no prose block over 4 sentences. "none." is a whole section.
 
-**Collapse each validation query, don't narrate it.** Under the short validation bullets, put one `<details>` per check, with a `<summary>` saying what the check proves, the sql and its output. A reviewer can re-run a query but not a paragraph. Show an old-versus-new comparison as a small table.
+**Collapse each validation query, don't narrate it.** Under the short validation bullets, put one `<details>` per check, with a `<summary>` saying what the check proves, the sql and its output. A reviewer can re-run a query but not a paragraph. Show an old-versus-new comparison as a small table inside that `<details>`.
 
 **On a big change, structure beats the word count.** ~500 words of structured prose was accepted where ~180 words of paragraphs was rejected. When the change has distinct parts:
 

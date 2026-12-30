@@ -30,7 +30,7 @@ Work in `analysis/b-corp-jobs`. Read its README for what each file holds.
 ## 4. Add companies
 
 - Add rows to a csv in `data/seeds/` with the same header as the others.
-- Never fetch bcorporation.net directly. It sits behind a bot check, so use web search results for its company pages, or the B Lab data.world export saved as `data/bcorp_directory.csv`.
+- Never fetch bcorporation.net directly. It sits behind a bot check, so use web search results for its company pages, or the B Lab data.world export at `data/bcorp_directory.csv` if it has been downloaded.
 - Confirm a company is still certified before adding it.
 
 ## Worked case

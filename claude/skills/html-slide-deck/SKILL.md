@@ -56,10 +56,10 @@ Build the deck as one HTML file: inline CSS, inline JS, Google Fonts only. Keep 
 
 ## Step 5 — Check every slide you touched
 
-- Render each changed slide headlessly at 1185×720: `chrome-headless-shell --headless --hide-scrollbars --window-size=1185,720 --virtual-time-budget=3000 --screenshot=out.png "file://…/index.html#N"`.
+- Render each changed slide headlessly at 1185×720: `~/Library/Caches/ms-playwright/chromium_headless_shell-*/*/chrome-headless-shell --headless --hide-scrollbars --window-size=1185,720 --virtual-time-budget=3000 --screenshot=out.png "file://…/index.html#N"`.
 - Render each step of an animated slide. Force a step by injecting `<script>step=k;setX(k);</script>` into a copy, with transitions disabled.
 - Read every screenshot. Look for labels clipped at a panel edge, text running out of its box, labels on top of edges, and headings wrapping onto a third line. Fix by shortening the label first, then by widening the box.
-- Check one slide at 400px wide.
+- Check one slide at 390px wide.
 
 ## Step 6 — Publish
 

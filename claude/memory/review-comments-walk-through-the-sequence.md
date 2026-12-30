@@ -19,4 +19,4 @@ I posted four review comments that were correct but dense. Jeremy said he did no
 
 **Why:** the author often wasn't in my analysis. A dense, correct comment gets a "can you explain?" reply, or a wrong fix, and that costs a round trip each time.
 
-**How to apply:** draft every review comment in this shape before posting. Keep it lowercase and short, with each step one sentence. Shape governs here. [[plain-language-in-writeups]] governs vocabulary, and [[explain-to-a-reader-who-was-not-there]] governs longer write-ups.
+**How to apply:** draft every review comment in this shape before posting. When the code settles the point and there is nothing to ask, open with the concrete change instead ([[review-comment-tone-and-placement]]). A finding that repeats on other lines gets the full comment once; on each other line, name the case in one sentence and link the full comment. Keep it lowercase and short, with each step one sentence. Shape governs here. [[plain-language-in-writeups]] governs vocabulary, and [[explain-to-a-reader-who-was-not-there]] governs longer write-ups.

@@ -22,7 +22,9 @@ leave out:
 **Why:** i rewrote a ~230-word draft (a headline, a call chain, a five-column table of runs, a consequence paragraph and two numbered questions) into ~80 words in this shape. the owning team needs the symptom, the links and the ask. everything else is in the logs they can open, and a long report reads as more urgent than it is.
 
 **How to apply:**
-- this is for engineers who own the tool. a question to finance or other non-engineers takes [[structured-questions-to-business-stakeholders]] instead.
+- this is for an error from a tool another team owns. a follow-up about wrong rows in their table, from a dbt alert, takes the dbt-alert-diagnosis shape instead. a behaviour that may be by design takes [[tickets-for-others-leave-design-open]].
+- the bare links are deliberate here: the owner opens every one, and the one-word label is the source.
+- a question to finance or other non-engineers takes [[structured-questions-to-business-stakeholders]] instead.
 - soften the register: "periodically", "i wanted to check", "do we know of". the report asks, it doesn't diagnose.
 - keep the verbatim error string and the links. those are what the owner searches and opens.
 - [[writing-concise-and-lowercase]] and [[links-carry-where-it-was-said]] still apply.

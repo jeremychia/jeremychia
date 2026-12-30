@@ -7,7 +7,7 @@ and the failure cases. Read the matching file before acting on a task its hook n
 
 ## Writing
 
-- **Lowercase prose.** Inline comments, PR descriptions, PR comments, commit bodies, slack messages to anyone. Real
+- **Lowercase prose.** Inline comments, PR descriptions, PR comments, commit bodies, slack messages to anyone. Ticket descriptions, yml descriptions and self-assessments use sentence case instead. Real
   identifiers and data literals keep their own casing — lowercasing those misstates the
   data.
 - **Plain language, first time, without being asked.** No jargon where an ordinary word
@@ -23,11 +23,11 @@ and the failure cases. Read the matching file before acting on a task its hook n
   and abbreviations expanded on first use. No aphorisms, metaphor-verbs or objects as actors.
   Take only the sentence construction from a pasted rewrite, and keep lowercase.
 - **Never hard-wrap prose.** One paragraph is one line in PR bodies, comments, yml descriptions
-  and markdown. Wrap only code and commit message bodies.
+  and markdown. Wrap only code, inline code comments and commit message bodies.
 - **Lead with what went wrong, then what the change does, then what was checked, then who acts
   next.** Explain each term where it first appears. The reader is often not an engineer.
 - **Short by default, and shorter than feels natural.** A PR body is ~150 words of prose,
-  200 at the outside. Write short first — drafting long and trimming produces a compressed
+  200 at the outside. A big change with distinct parts may run longer when it is structured, with sub-headings and tables. Write short first — drafting long and trimming produces a compressed
   essay rather than a short document.
 - **Improving someone's draft keeps all its content.** "make it more readable" means reorder
   and reword, not cut. Suggest cuts in the reply instead.
@@ -71,10 +71,10 @@ and the failure cases. Read the matching file before acting on a task its hook n
   comment where they apply to one finding.
 - **Verify every claim before writing it.** Assertions that sound right are the ones that
   turn out wrong; check rather than infer, and say when something was not verifiable.
-- **Walk the author through the failure.** The question first, in one plain sentence, then
-  the steps as a numbered list, then who gets hurt, then the fix.
-- **Same length rules as everything else.** 1–3 short lowercase paragraphs per finding:
-  what is wrong, the number that proves it, the fix.
+- **Walk the author through the failure.** The question first, in one plain sentence, or the
+  concrete change when the code settles it. Then the steps as a numbered list, who gets hurt, and the fix.
+- **Same length rules as everything else.** 1–3 short lowercase paragraphs per finding,
+  with the number that proves it.
 - **A written assertion needs a test behind it.** An invariant in a description that
   nothing checks reads to everyone downstream as though it were enforced.
 - **Name things for the assertion, not the caller.** A helper named for the first thing

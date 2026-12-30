@@ -31,7 +31,7 @@ The cut is not proportional trimming — it is **deleting whole categories**:
 What survives: what changed and its scope, the rule in a sentence so a reviewer can judge
 consistency, what was validated as one number, and the manual actions.
 
-**Review comments on someone else's PR follow the same rule.** Write 1–3 short lowercase paragraphs per finding: what is wrong, the number that proves it, the fix. Link an engineering principle as a short clause inside the finding ("a refactor should keep behaviour, and here it is cheap to keep"), never as its own paragraph. Anchor each comment to a line range, not a single line.
+**Review comments on someone else's PR follow the same rule.** Write 1–3 short lowercase paragraphs per finding, in the order [[review-comments-walk-through-the-sequence]] gives, with the number that proves it. Link an engineering principle as a short clause inside the finding ("a refactor should keep behaviour, and here it is cheap to keep"), never as its own paragraph. Anchor each comment to a line range, not a single line.
 
 **Chat replies to me are a few lowercase lines.** Lead with the result and its link. Flag only what changes what I do next, such as a repo with no PR CI or a manual step no deploy will run, one sentence each. Skip headings, step lists, recaps of work I can see in the PR or ticket, and closing summaries. A ticket description is the exception: full detail and normal sentence case are fine there.
 

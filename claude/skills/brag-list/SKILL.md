@@ -136,14 +136,14 @@ Use this for an HR form with free-text questions: onboarding, probation, or a qu
 
 ## Worked case
 
-> **€1.29m of cost was carried out of August that should have stayed in it.** Fixed, merged ([#2361](https://github.com/vinted/dataverse-finance/pull/2361), [FDSA-3370](https://vinted.atlassian.net/browse/FDSA-3370)).
-> - **what:** an upstream change stopped cancelled purchases showing as refunded, so the accrual rule moved their fees into September. The status now comes from the payments table, closed months stay frozen, and a daily test guards it.
-> - **above and beyond:** I traced the upstream change and warned its owners so other consumers can check their models.
-> - **values:** [Ownership / Aim High / Co-create]
+> **€1.29m of cost was carried out of August that should have stayed in it.** Fixed, merged ([PR](<pull request link>), [ticket](<ticket link>)).
+> - **What:** an upstream change stopped cancelled purchases showing as refunded, so the accrual rule moved their fees into September. The status now comes from the payments table, closed months stay frozen, and a daily test guards it.
+> - **Above and beyond:** I traced the upstream change and warned its owners so other consumers can check their models.
+> - **Values:** [Ownership / Aim High / Co-create]
 
 Reflection form, one example:
 
 > ### Fixing problems at the source
-> - **Achieved:** Traced about 44k invoice lines a month that file the UK as "GB" to core billing, and wrote the fix in their code ([core#137604](https://github.com/vinted/core/pull/137604)).
-> - **Missed:** The core fix was still in review at the end of the period, so a temporary mapping covered the gap ([#2378](https://github.com/vinted/dataverse-finance/pull/2378)). It merged on 29 Sep ([core#137777](https://github.com/vinted/core/pull/137777)).
+> - **Achieved:** Traced about 44k invoice lines a month that file the UK as "GB" to core billing, and wrote the fix in their code ([fix](<pull request link>)).
+> - **Missed:** The core fix was still in review at the end of the period, so a temporary mapping covered the gap ([mapping](<pull request link>)). It merged on 29 Sep ([merged](<pull request link>)).
 > - **Values demonstrated:** *Ownership* and *Co-create*.
