@@ -10,3 +10,6 @@ claude/skills/.trash/
 
 # private sources kept beside a public skill
 *.local.md
+
+# bug hunts of employer repos stay local; this repo is public
+analysis/bug-hunt/
