@@ -503,8 +503,7 @@ This reduces education LU from 5.3 → 4.3 per institution and produces lines th
 
 Current-role bullets keep to one line (bullet style, Step 4); this applies to older roles and education. Fixing orphans through small wording changes is iterative and slow. The root fix is in the base resume: bullets should be written to land either cleanly under 731px (one line) or richly over 1024px (two full lines). The 731–1024px zone is a trap — avoid it at source. When adapting, if a bullet lands in the orphan zone after rephrasing, either:
 1. Trim to <731px first (often just a few words), or
-2. Extend to >1024px (add context or a secondary outcome).
-Do not try to hit 1024px exactly — the pixel model is approximate and you will oscillate. Aim for 1040px+ to give headroom.
+2. Extend to >1024px (add context or a secondary outcome). Do not try to hit 1024px exactly — the pixel model is approximate and you will oscillate. Aim for 1040px+ to give headroom.
 
 ### Checker vs. renderer gap (from 2026-06-20 session)
 

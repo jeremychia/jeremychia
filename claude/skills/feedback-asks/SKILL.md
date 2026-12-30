@@ -90,12 +90,10 @@ Open every request with the same three or four sentences: what it is for, that t
 A per-person block for a close peer who reviews the user's code and disagreed with them recently:
 
 > ### Alex
->
 > **Why them:** we reviewed about 90 of each other's PRs, and they turned my review notes into the team's code rules.
 >
 > 3. Since spring we've reviewed about 90 of each other's PRs, and you turned my review notes into the team's rules. Has any of that changed how you or the team write code? Or has it made little difference?
 > 4. When you've disagreed with me, on the controls design or more recently on the migration, did you feel I listened? On shared work, do I leave you enough room, or do I take too much myself?
->
 > **Message:**
 >
 > > hi alex, i'm asking a few people for feedback for my review. you've seen more of my work than anyone this year, and you tell me when i'm wrong. i'll send a request with a few short questions. honest answers help most, good or bad. could you reply by [date]? thanks!

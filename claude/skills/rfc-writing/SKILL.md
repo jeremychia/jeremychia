@@ -75,5 +75,4 @@ Before, under Proposal:
 After:
 
 > Two config files feed a new table that applies each carrier discount campaign to its orders.
->
 > ▸ **How the models work** (collapsed: the key, the lineage and the prod run, with the 4% change in a table beside what it measures)

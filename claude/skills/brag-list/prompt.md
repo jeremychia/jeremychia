@@ -5,31 +5,22 @@ Kept verbatim so the skill can be re-derived if it drifts.
 ## 2026-09-28, first ask
 
 > would it be possible to look through my contributions in confluence, jira, github, and slack - and compile my "brag" list for updating my manager? this is the format which he had outlined:
->
 > in this document: <manager's template doc>
->
 > (the weekly achievements/reflections template, see [context/manager-format.md](~/Documents/Github/brag/context/manager-format.md))
->
 > can you please focus on
 >
 > - what was done
 > - what was the impact created - from a business and technical perspective (e.g. clearing tech debt is improving code standards, preparing us for upgrade to dbt 2.0, etc.
 > - how it could be going above and beyond, exceeding expectations (e.g. creating the suggestion for backend to try accelerate the development cycle, creating systems, etc.)
 > - show also how it aligns with the vinted values: <company values page>
->
 > can you please save this prompt into jeremychia (my personal github repository?)
 
 ## 2026-09-28, follow-up
 
-> do you think you could do it from 1 august up to the present week?
-> can you also include that i made a contribution to an open source page:
-> https://github.com/dbt-labs/dbt-external-tables/pull/412
->
+> do you think you could do it from 1 august up to the present week? can you also include that i made a contribution to an open source page: https://github.com/dbt-labs/dbt-external-tables/pull/412
 > aim to include references to this as well:
 > <tracking sheet>
->
-> think about how i fulfill this at an IC3 level or even an IC4 level
-> write the prompt, these context, and the component files to my personal repository (jeremychia) and commit
+> think about how i fulfill this at an IC3 level or even an IC4 level write the prompt, these context, and the component files to my personal repository (jeremychia) and commit
 
 ## 2026-09-28, later asks
 

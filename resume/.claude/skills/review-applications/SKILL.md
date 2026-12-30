@@ -90,14 +90,11 @@ Document any "low-confidence" or "inferred" labels in the synthesis — do not p
 
 Produce three lists:
 
-**Immediate changes to `resume-base.json`:**
-Changes with clear evidence from 3+ rejection signals. Be specific — which bullet, which section, what to add or remove. Only include changes supported by explicit evidence, not inference.
+**Immediate changes to `resume-base.json`:** Changes with clear evidence from 3+ rejection signals. Be specific — which bullet, which section, what to add or remove. Only include changes supported by explicit evidence, not inference.
 
-**Interview preparation gaps:**
-Skills, stories, or framings that came up in late-stage rejections. These belong in practice, not the resume.
+**Interview preparation gaps:** Skills, stories, or framings that came up in late-stage rejections. These belong in practice, not the resume.
 
-**Application strategy:**
-Which role types or companies to deprioritise based on conversion data. Which signals suggest better fit.
+**Application strategy:** Which role types or companies to deprioritise based on conversion data. Which signals suggest better fit.
 
 For each recommendation, note the evidence count and confidence level: **High** (3+ explicit mentions), **Medium** (2 explicit or 1 explicit + pattern), **Low** (inferred from thin evidence).
 

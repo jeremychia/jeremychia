@@ -56,20 +56,15 @@ You are doing the research — do not ask the user. If the user provided a Linke
 
 ## Step 4 — Analyse for the prep document
 
-**4A — What the hiring manager needs from this hire:**
-Based on their background and current role, infer what they need the new person to do for them — not just the company. What have they stopped doing since promotion? What would make their job easier, or make them look good internally?
+**4A — What the hiring manager needs from this hire:** Based on their background and current role, infer what they need the new person to do for them — not just the company. What have they stopped doing since promotion? What would make their job easier, or make them look good internally?
 
-**4B — What they will probe:**
-Based on their background, what are they best qualified to test? A manager who came from the same role will probe technical depth and independence. A manager from a business background will probe stakeholder communication and business impact. A new manager will probe whether you can work without direction.
+**4B — What they will probe:** Based on their background, what are they best qualified to test? A manager who came from the same role will probe technical depth and independence. A manager from a business background will probe stakeholder communication and business impact. A new manager will probe whether you can work without direction.
 
-**4C — Their implicit fear:**
-What's the hire they most dread making? (e.g. someone who leaves in 12 months, someone who needs constant management, someone who alienates stakeholders). Frame the fear specifically, not generically.
+**4C — Their implicit fear:** What's the hire they most dread making? (e.g. someone who leaves in 12 months, someone who needs constant management, someone who alienates stakeholders). Frame the fear specifically, not generically.
 
-**4D — STAR story adjustments:**
-Take 3 themes from the JD. For each, adjust the STAR story angle to what this specific hiring manager will respond to. A business-first manager wants the business outcome; an engineering-first manager wants the technical decision; a new manager wants initiative and independence.
+**4D — STAR story adjustments:** Take 3 themes from the JD. For each, adjust the STAR story angle to what this specific hiring manager will respond to. A business-first manager wants the business outcome; an engineering-first manager wants the technical decision; a new manager wants initiative and independence.
 
-**4E — Questions for the hiring manager:**
-Generate 4 questions. Each must:
+**4E — Questions for the hiring manager:** Generate 4 questions. Each must:
 - Be specific to this hiring manager's background or current situation (reference something real from Steps 3A–3F)
 - Have a clear purpose: what does the answer tell you, and why does it help you decide?
 - Not feel like a gotcha — they should feel like thoughtful curiosity, not a test
