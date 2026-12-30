@@ -42,7 +42,7 @@ Before using the values or the framework, check that each is still current. Each
 
 ## 4. Link everything
 
-- **Internal links are required**, so every claim can be checked. Use the full URL: `https://github.com/<org>/<repo>/pull/<n>`, `https://vinted.atlassian.net/browse/<KEY>`, the Confluence page URL, and the Slack permalink.
+- **Internal links are required**, so every claim can be checked. Use the full URL: `https://github.com/<org>/<repo>/pull/<n>`, `https://<site>.atlassian.net/browse/<KEY>`, the Confluence page URL, and the Slack permalink.
 - **Never build a Slack URL from an id you have not seen in a permalink.** User-group ids (`S…`) are not channels.
 
 ## 5. Build the self-assessment

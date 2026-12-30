@@ -7,3 +7,6 @@ claude/skills/synced/
 
 # trash the claude code harness leaves when it removes a skill
 claude/skills/.trash/
+
+# private sources kept beside a public skill
+*.local.md
