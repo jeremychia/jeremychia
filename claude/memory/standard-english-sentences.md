@@ -34,6 +34,7 @@ metadata:
 | data as a container or traveller: "the model holds one month", "the month held in X", "once the data lands" | "the model contains data for one month only", "the same month as the data in X", "once the data arrives" |
 | "half rows" | "incomplete rows" |
 | intensifiers: genuinely, simply, just | nothing — delete them |
+| a closing contrast for rhythm: "the query costs under a cent, and a dry run costs nothing." (called "inauthentic, reads like an AI") | put the fact where it decides something, e.g. as a cost in a trade-off table, or cut it |
 
 **Explain a mechanism once instead of standing a word in for it.** "held by its expiry" drew "what does 'held' mean here?" Write "its expiry keeps it under the limit" and say once what the expiry does. A column named with such a word keeps its spelling but gets the plain gloss.
 

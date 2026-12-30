@@ -32,3 +32,5 @@ scope — and say what the search could not cover. See [[verify-before-asserting
 claim itself; this rule is about letting someone else check it.
 
 **Link every reference, every time.** Never write "(same page)", "the same contract", "see above" or "as linked earlier": a reader skimming one bullet, or landing on it from a link, has nothing earlier to resolve. Link by default, not on request. Before publishing, scan the text outside links for every pull request, ticket, standard, page, model, test and dashboard it names, and link each one, with code pinned to a commit and line. A regex over the text with links stripped finds the misses in one pass.
+
+**A claim that something went wrong needs its link most.** A bug, an error, a breach, a wrong number or a complaint about someone's work gets a permalink to the message, page or ticket that shows it. This holds in chat answers as much as in documents. Writing "#channel, 4 Nov" instead of the permalink is the same miss. I was reminded after an answer that named a statement bug, a test that hurt sales and a rise in escalations with only a channel and a date.
